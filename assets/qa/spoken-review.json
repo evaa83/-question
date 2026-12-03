@@ -1,0 +1,5110 @@
+{
+  "summary": {
+    "date": "2026-11-23",
+    "reviewed": 321,
+    "published": 321,
+    "skipped": [],
+    "changed_zh": 321,
+    "max_main_zh_characters": 21,
+    "separate_followups": 56,
+    "scope": "去除抽象用語、口語化、一個主問句、追問另列",
+    "listening_test": "未進行真人聽記測試"
+  },
+  "items": [
+    {
+      "version_id": "EXT-001-V01",
+      "card_id": "EXT-001",
+      "collection": "self",
+      "before": {
+        "zh": "如果可以體驗一種工作，你想試試看什麼？為什麼？",
+        "en": "If you could try a job for a day, what would you choose and why?"
+      },
+      "after": {
+        "zh": "如果能體驗一種工作，你想試什麼？",
+        "en": "What job would you like to try?",
+        "followups": [
+          {
+            "zh": "你為什麼想試？",
+            "en": "Why would you like to try it?"
+          }
+        ]
+      },
+      "revision_id": 747
+    },
+    {
+      "version_id": "QTS-001-V02",
+      "card_id": "QTS-001",
+      "collection": "self",
+      "before": {
+        "zh": "在與人相處時，哪些互動會讓你感覺彼此真正靠近？",
+        "en": "Which kinds of interaction help you feel close to another person?"
+      },
+      "after": {
+        "zh": "怎樣的相處會讓你覺得跟對方很親近？",
+        "en": "What helps you feel close to someone?",
+        "followups": []
+      },
+      "revision_id": 795
+    },
+    {
+      "version_id": "QTS-002-V02",
+      "card_id": "QTS-002",
+      "collection": "self",
+      "before": {
+        "zh": "回想一次大家都往同一方向走、你卻選擇不跟隨的經驗；你如何守住自己的判斷？",
+        "en": "Recall a time you resisted the crowd. How did you stay with your own judgment?"
+      },
+      "after": {
+        "zh": "別人都同意時，你有過不同的想法嗎？",
+        "en": "Have you ever disagreed when everyone else agreed?",
+        "followups": [
+          {
+            "zh": "當時你怎麼表達？",
+            "en": "How did you express it?"
+          }
+        ]
+      },
+      "revision_id": 796
+    },
+    {
+      "version_id": "QTS-003-V02",
+      "card_id": "QTS-003",
+      "collection": "self",
+      "before": {
+        "zh": "回頭看，有哪個選擇讓你至今仍慶幸自己當時做了決定？",
+        "en": "Looking back, which choice are you especially glad you made?"
+      },
+      "after": {
+        "zh": "你最慶幸自己做過哪個決定？",
+        "en": "Which decision are you most glad you made?",
+        "followups": []
+      },
+      "revision_id": 797
+    },
+    {
+      "version_id": "QTS-004-V02",
+      "card_id": "QTS-004",
+      "collection": "self",
+      "before": {
+        "zh": "哪一段不容易的經歷，教會了你原先不懂的人生道理？",
+        "en": "What did a difficult experience teach you that you had not understood before?"
+      },
+      "after": {
+        "zh": "哪次辛苦的經驗，讓你學到最多？",
+        "en": "Which hard experience taught you the most?",
+        "followups": []
+      },
+      "revision_id": 798
+    },
+    {
+      "version_id": "QTS-005-V02",
+      "card_id": "QTS-005",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些往來，讓你感覺維持關係的力氣主要來自自己？",
+        "en": "In which connections do you feel you carry most of the effort?"
+      },
+      "after": {
+        "zh": "哪段關係，讓你覺得只有自己在付出？",
+        "en": "Which relationship feels like you are making all the effort?",
+        "followups": []
+      },
+      "revision_id": 799
+    },
+    {
+      "version_id": "QTS-006-V02",
+      "card_id": "QTS-006",
+      "collection": "self",
+      "before": {
+        "zh": "如果能和過去的自己聊聊關係，你最想提醒當時的自己什麼？",
+        "en": "What would you want your younger self to understand about relationships?"
+      },
+      "after": {
+        "zh": "談到感情，你想提醒年輕時的自己什麼？",
+        "en": "What relationship advice would you give your younger self?",
+        "followups": []
+      },
+      "revision_id": 800
+    },
+    {
+      "version_id": "QTS-007-V02",
+      "card_id": "QTS-007",
+      "collection": "self",
+      "before": {
+        "zh": "長大的過程中，有哪段經驗至今仍影響你往前走的方式？",
+        "en": "Which early experience still affects how you move forward today?"
+      },
+      "after": {
+        "zh": "小時候的哪件事，到現在還會影響你？",
+        "en": "What childhood experience still affects you today?",
+        "followups": []
+      },
+      "revision_id": 801
+    },
+    {
+      "version_id": "QTS-008-V02",
+      "card_id": "QTS-008",
+      "collection": "self",
+      "before": {
+        "zh": "沒有人坐在副駕駛座時，你通常怎麼開車？這反映了怎樣的你？",
+        "en": "How do you tend to drive when no one is beside you, and what does that reveal about you?"
+      },
+      "after": {
+        "zh": "自己一個人開車時，你通常怎麼開？",
+        "en": "How do you usually drive when you are alone?",
+        "followups": []
+      },
+      "revision_id": 802
+    },
+    {
+      "version_id": "QTS-009-V02",
+      "card_id": "QTS-009",
+      "collection": "self",
+      "before": {
+        "zh": "經歷重要之人的離去後，你對生活有了哪些新的理解？",
+        "en": "How has losing someone important changed your understanding of life?"
+      },
+      "after": {
+        "zh": "失去重要的人後，你對生活有什麼新想法？",
+        "en": "What did losing someone important teach you about life?",
+        "followups": []
+      },
+      "revision_id": 803
+    },
+    {
+      "version_id": "QTS-010-V02",
+      "card_id": "QTS-010",
+      "collection": "self",
+      "before": {
+        "zh": "談到性生活，你目前感到被滿足的地方與尚未被滿足的地方各是什麼？",
+        "en": "Which parts of your sexual life feel fulfilling, and which feel unfulfilled?"
+      },
+      "after": {
+        "zh": "你對現在的性生活滿意嗎？",
+        "en": "Are you satisfied with your sex life?",
+        "followups": []
+      },
+      "revision_id": 804
+    },
+    {
+      "version_id": "QTS-011-V02",
+      "card_id": "QTS-011",
+      "collection": "self",
+      "before": {
+        "zh": "眼下有哪些事情，常常悄悄佔據你的擔憂？",
+        "en": "What concerns keep returning to your attention these days?"
+      },
+      "after": {
+        "zh": "你最近最擔心什麼？",
+        "en": "What worries you most these days?",
+        "followups": []
+      },
+      "revision_id": 805
+    },
+    {
+      "version_id": "QTS-012-V02",
+      "card_id": "QTS-012",
+      "collection": "self",
+      "before": {
+        "zh": "最近有哪些處境，容易讓你覺得卡住或心煩？",
+        "en": "Which recent situations have left you frustrated or unsettled?"
+      },
+      "after": {
+        "zh": "最近什麼事最讓你心煩？",
+        "en": "What has been frustrating you lately?",
+        "followups": []
+      },
+      "revision_id": 806
+    },
+    {
+      "version_id": "QTS-013-V02",
+      "card_id": "QTS-013",
+      "collection": "self",
+      "before": {
+        "zh": "如果把最近的壓力逐項攤開，你會看到哪些來源？",
+        "en": "What sources would appear if you mapped out your current pressures?"
+      },
+      "after": {
+        "zh": "你現在最大的壓力來自哪裡？",
+        "en": "What is your biggest source of stress right now?",
+        "followups": []
+      },
+      "revision_id": 807
+    },
+    {
+      "version_id": "QTS-014-V02",
+      "card_id": "QTS-014",
+      "collection": "self",
+      "before": {
+        "zh": "你正在把哪些想法或感受，變成實際的作品或成果？",
+        "en": "What ideas or feelings are you turning into something you create?"
+      },
+      "after": {
+        "zh": "你最近創作了什麼？",
+        "en": "What have you created lately?",
+        "followups": []
+      },
+      "revision_id": 808
+    },
+    {
+      "version_id": "QTS-015-V02",
+      "card_id": "QTS-015",
+      "collection": "self",
+      "before": {
+        "zh": "別人眼中的地位高低，在你的選擇裡佔了多大的位置？",
+        "en": "How much does perceived social standing shape your choices?"
+      },
+      "after": {
+        "zh": "別人怎麼看你的地位，對你有多重要？",
+        "en": "How much does your social standing matter to you?",
+        "followups": []
+      },
+      "revision_id": 809
+    },
+    {
+      "version_id": "QTS-016-V02",
+      "card_id": "QTS-016",
+      "collection": "self",
+      "before": {
+        "zh": "你怎麼安排生活，讓工作以外的重要事物也有位置？",
+        "en": "How do you make room for what matters beyond your work?"
+      },
+      "after": {
+        "zh": "你怎麼讓工作以外的生活也有時間？",
+        "en": "How do you make time for life outside work?",
+        "followups": []
+      },
+      "revision_id": 810
+    },
+    {
+      "version_id": "QTS-017-V02",
+      "card_id": "QTS-017",
+      "collection": "self",
+      "before": {
+        "zh": "誰能在你需要時，用理解與熱情帶給你溫暖？",
+        "en": "Who brings you warmth through understanding and enthusiasm?"
+      },
+      "after": {
+        "zh": "誰最能帶給你溫暖？",
+        "en": "Who brings you the most warmth?",
+        "followups": []
+      },
+      "revision_id": 811
+    },
+    {
+      "version_id": "QTS-018-V02",
+      "card_id": "QTS-018",
+      "collection": "self",
+      "before": {
+        "zh": "在這段伴侶關係裡，你們如何讓彼此都有成長的空間？",
+        "en": "How do you and your partner make room for each other's growth?"
+      },
+      "after": {
+        "zh": "你和伴侶在哪些地方一起成長了？",
+        "en": "In what ways have you and your partner grown together?",
+        "followups": []
+      },
+      "revision_id": 812
+    },
+    {
+      "version_id": "QTS-019-V02",
+      "card_id": "QTS-019",
+      "collection": "self",
+      "before": {
+        "zh": "如果辨認一個最常牽動你選擇的害怕，它會是什麼？",
+        "en": "Which fear most often shapes the decisions you make?"
+      },
+      "after": {
+        "zh": "你最常因為怕什麼，而改變決定？",
+        "en": "Which fear most often affects your decisions?",
+        "followups": []
+      },
+      "revision_id": 813
+    },
+    {
+      "version_id": "QTS-020-V02",
+      "card_id": "QTS-020",
+      "collection": "self",
+      "before": {
+        "zh": "工作中有哪些部分，會讓你真心覺得「我喜歡正在做的事」？",
+        "en": "Which parts of your work make you genuinely glad to be doing it?"
+      },
+      "after": {
+        "zh": "你最喜歡工作裡的哪一部分？",
+        "en": "What do you enjoy most about your work?",
+        "followups": []
+      },
+      "revision_id": 814
+    },
+    {
+      "version_id": "QTS-021-V02",
+      "card_id": "QTS-021",
+      "collection": "self",
+      "before": {
+        "zh": "遇到真正重要的事情時，你會放心向誰靠近？",
+        "en": "Whom do you trust enough to turn to when something really matters?"
+      },
+      "after": {
+        "zh": "有重要的事時，你會找誰幫忙？",
+        "en": "Who do you turn to when something important comes up?",
+        "followups": []
+      },
+      "revision_id": 815
+    },
+    {
+      "version_id": "QTS-022-V02",
+      "card_id": "QTS-022",
+      "collection": "self",
+      "before": {
+        "zh": "當精神被消耗之後，什麼能幫你慢慢充回能量？",
+        "en": "What helps restore your energy after you feel depleted?"
+      },
+      "after": {
+        "zh": "累了以後，你怎麼恢復精神？",
+        "en": "How do you restore your energy when you are tired?",
+        "followups": []
+      },
+      "revision_id": 816
+    },
+    {
+      "version_id": "QTS-023-V02",
+      "card_id": "QTS-023",
+      "collection": "self",
+      "before": {
+        "zh": "有沒有一段對人的不滿，你一直還沒有放下？",
+        "en": "Is there resentment toward someone that you are still carrying?"
+      },
+      "after": {
+        "zh": "你對誰還有放不下的不滿？",
+        "en": "Whom do you still feel resentful toward?",
+        "followups": []
+      },
+      "revision_id": 817
+    },
+    {
+      "version_id": "QTS-024-V02",
+      "card_id": "QTS-024",
+      "collection": "self",
+      "before": {
+        "zh": "目前的職涯，在哪些地方符合或不符合你想要的生活？",
+        "en": "How does your present career fit, or fail to fit, the life you want?"
+      },
+      "after": {
+        "zh": "你對目前的工作滿意嗎？",
+        "en": "Are you happy with your career right now?",
+        "followups": [
+          {
+            "zh": "哪個部分最影響你的感受？",
+            "en": "Which part most affects how you feel?"
+          }
+        ]
+      },
+      "revision_id": 818
+    },
+    {
+      "version_id": "QTS-025-V02",
+      "card_id": "QTS-025",
+      "collection": "self",
+      "before": {
+        "zh": "置身目前的感情關係，你的幸福感如何？是什麼影響它？",
+        "en": "How happy do you feel in your relationship, and what shapes that feeling?"
+      },
+      "after": {
+        "zh": "你在現在的感情裡快樂嗎？",
+        "en": "Are you happy in your relationship?",
+        "followups": [
+          {
+            "zh": "是什麼讓你有這種感受？",
+            "en": "What makes you feel that way?"
+          }
+        ]
+      },
+      "revision_id": 819
+    },
+    {
+      "version_id": "QTS-026-V02",
+      "card_id": "QTS-026",
+      "collection": "self",
+      "before": {
+        "zh": "過往有哪些受傷的經驗，現在仍需要你的照顧？",
+        "en": "Which painful experiences from your past still need care today?"
+      },
+      "after": {
+        "zh": "過去有沒有什麼傷，到現在還讓你難受？",
+        "en": "Is there a past hurt that still troubles you?",
+        "followups": []
+      },
+      "revision_id": 820
+    },
+    {
+      "version_id": "QTS-027-V02",
+      "card_id": "QTS-027",
+      "collection": "self",
+      "before": {
+        "zh": "什麼做法能幫你把注意力，帶回正在經歷的這一刻？",
+        "en": "What helps bring your attention back to the moment you are living?"
+      },
+      "after": {
+        "zh": "你怎麼讓自己專心在眼前的事？",
+        "en": "How do you focus on what is happening now?",
+        "followups": []
+      },
+      "revision_id": 821
+    },
+    {
+      "version_id": "QTS-028-V02",
+      "card_id": "QTS-028",
+      "collection": "self",
+      "before": {
+        "zh": "伴侶身上有哪些特質，會讓你由衷欣賞？",
+        "en": "Which qualities in your partner earn your sincere admiration?"
+      },
+      "after": {
+        "zh": "你最欣賞伴侶哪個特質？",
+        "en": "Which quality do you most admire in your partner?",
+        "followups": []
+      },
+      "revision_id": 822
+    },
+    {
+      "version_id": "QTS-029-V02",
+      "card_id": "QTS-029",
+      "collection": "self",
+      "before": {
+        "zh": "你會如何為真正深入的交談，留下時間與心力？",
+        "en": "How do you protect time and attention for conversations that go deeper?"
+      },
+      "after": {
+        "zh": "你會怎麼安排時間，好好跟人聊聊？",
+        "en": "How do you make time for a meaningful conversation?",
+        "followups": []
+      },
+      "revision_id": 823
+    },
+    {
+      "version_id": "QTS-030-V02",
+      "card_id": "QTS-030",
+      "collection": "self",
+      "before": {
+        "zh": "最近在睡眠、飲食與補充水分上，你給自己的照顧夠嗎？",
+        "en": "How well have you been caring for your sleep, food, and hydration lately?"
+      },
+      "after": {
+        "zh": "你最近有好好照顧身體嗎？",
+        "en": "Have you been taking care of your body lately?",
+        "followups": [
+          {
+            "zh": "睡眠、吃飯和喝水，哪一項最需要照顧？",
+            "en": "Which needs more care: sleep, food, or water?"
+          }
+        ]
+      },
+      "revision_id": 824
+    },
+    {
+      "version_id": "QTS-031-V02",
+      "card_id": "QTS-031",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些關係中的分歧，你還沒有找到合適的處理方式？",
+        "en": "Which disagreements in your life still await a workable response?"
+      },
+      "after": {
+        "zh": "你和誰的衝突還沒解決？",
+        "en": "With whom do you have an unresolved conflict?",
+        "followups": []
+      },
+      "revision_id": 825
+    },
+    {
+      "version_id": "QTS-032-V02",
+      "card_id": "QTS-032",
+      "collection": "self",
+      "before": {
+        "zh": "在你看來，一份愛要持續下去，需要被怎樣對待？",
+        "en": "What do you believe love needs in order to endure?"
+      },
+      "after": {
+        "zh": "你覺得怎樣才能讓愛長久？",
+        "en": "What do you think helps love last?",
+        "followups": []
+      },
+      "revision_id": 826
+    },
+    {
+      "version_id": "QTS-033-V02",
+      "card_id": "QTS-033",
+      "collection": "self",
+      "before": {
+        "zh": "什麼樣的相處，會讓你覺得這段關係是健康的？",
+        "en": "What ways of relating tell you that a connection is healthy?"
+      },
+      "after": {
+        "zh": "你覺得健康的關係是什麼樣子？",
+        "en": "What does a healthy relationship look like to you?",
+        "followups": []
+      },
+      "revision_id": 827
+    },
+    {
+      "version_id": "QTS-034-V02",
+      "card_id": "QTS-034",
+      "collection": "self",
+      "before": {
+        "zh": "你是否注意到，自己又回到某種會傷害自己的熟悉模式？",
+        "en": "What familiar pattern do you return to even though it harms you?"
+      },
+      "after": {
+        "zh": "你有沒有一直重複、卻會傷害自己的做法？",
+        "en": "Do you keep repeating something that hurts you?",
+        "followups": []
+      },
+      "revision_id": 828
+    },
+    {
+      "version_id": "QTS-035-V02",
+      "card_id": "QTS-035",
+      "collection": "self",
+      "before": {
+        "zh": "最近一次認真聽從內在直覺時，你做了什麼選擇？",
+        "en": "What did you choose the last time you deliberately trusted your intuition?"
+      },
+      "after": {
+        "zh": "你上次照著直覺做決定，是什麼時候？",
+        "en": "When did you last make a decision based on intuition?",
+        "followups": []
+      },
+      "revision_id": 829
+    },
+    {
+      "version_id": "QTS-036-V02",
+      "card_id": "QTS-036",
+      "collection": "self",
+      "before": {
+        "zh": "如果分別列出工作讓你喜歡和不喜歡的部分，兩邊會寫些什麼？",
+        "en": "What would you put on separate lists of what you enjoy and dislike about work?"
+      },
+      "after": {
+        "zh": "你喜歡工作中的哪些事？",
+        "en": "What do you like about your work?",
+        "followups": [
+          {
+            "zh": "哪些事是你不喜歡的？",
+            "en": "What do you dislike about it?"
+          }
+        ]
+      },
+      "revision_id": 830
+    },
+    {
+      "version_id": "QTS-037-V02",
+      "card_id": "QTS-037",
+      "collection": "self",
+      "before": {
+        "zh": "你的哪些行動，正在為周遭或更大的世界帶來一點改變？",
+        "en": "What do you do that contributes to a better world around or beyond you?"
+      },
+      "after": {
+        "zh": "你做過什麼，讓周圍變得更好？",
+        "en": "What have you done to make the world around you better?",
+        "followups": []
+      },
+      "revision_id": 831
+    },
+    {
+      "version_id": "QTS-038-V02",
+      "card_id": "QTS-038",
+      "collection": "self",
+      "before": {
+        "zh": "若要重新走一條職業道路，你會被哪個方向吸引？",
+        "en": "If you started down a different career path, what would draw you?"
+      },
+      "after": {
+        "zh": "如果換一種工作，你想做什麼？",
+        "en": "What would you choose if you changed careers?",
+        "followups": []
+      },
+      "revision_id": 832
+    },
+    {
+      "version_id": "QTS-039-V02",
+      "card_id": "QTS-039",
+      "collection": "self",
+      "before": {
+        "zh": "哪個待做的決定，被你一次又一次往後放？背後的原因是什麼？",
+        "en": "Which decision do you keep delaying, and what is behind the delay?"
+      },
+      "after": {
+        "zh": "你有哪個決定一直拖著沒做？",
+        "en": "Which decision have you been putting off?",
+        "followups": [
+          {
+            "zh": "是什麼讓你遲遲沒決定？",
+            "en": "What has kept you from deciding?"
+          }
+        ]
+      },
+      "revision_id": 833
+    },
+    {
+      "version_id": "QTS-040-V02",
+      "card_id": "QTS-040",
+      "collection": "self",
+      "before": {
+        "zh": "曾有哪個不如意的經驗，後來讓你發現意想不到的好處？",
+        "en": "When did an unwelcome experience reveal an unexpected benefit?"
+      },
+      "after": {
+        "zh": "哪次不順利，後來反而帶來好事？",
+        "en": "When did a setback lead to something good?",
+        "followups": []
+      },
+      "revision_id": 834
+    },
+    {
+      "version_id": "QTS-041-V02",
+      "card_id": "QTS-041",
+      "collection": "self",
+      "before": {
+        "zh": "在你和別人的對話裡，開口與聽進去的比例大概如何？",
+        "en": "How is your conversation time divided between speaking and truly listening?"
+      },
+      "after": {
+        "zh": "和人聊天時，你比較常說還是常聽？",
+        "en": "In conversations, do you tend to speak or listen more?",
+        "followups": []
+      },
+      "revision_id": 835
+    },
+    {
+      "version_id": "QTS-042-V02",
+      "card_id": "QTS-042",
+      "collection": "self",
+      "before": {
+        "zh": "你最近一次離開熟悉、安全的範圍，去做了什麼？",
+        "en": "What did you do the last time you ventured beyond what felt familiar and safe?"
+      },
+      "after": {
+        "zh": "你最近試過什麼不熟悉的事？",
+        "en": "What unfamiliar thing have you tried recently?",
+        "followups": []
+      },
+      "revision_id": 836
+    },
+    {
+      "version_id": "QTS-043-V02",
+      "card_id": "QTS-043",
+      "collection": "self",
+      "before": {
+        "zh": "壓力升高時，哪些日常做法能支持你的身心？",
+        "en": "Which everyday practices support your wellbeing when pressure rises?"
+      },
+      "after": {
+        "zh": "壓力大時，什麼習慣能好好幫到你？",
+        "en": "Which habits help you handle stress in a healthy way?",
+        "followups": []
+      },
+      "revision_id": 837
+    },
+    {
+      "version_id": "QTS-044-V02",
+      "card_id": "QTS-044",
+      "collection": "self",
+      "before": {
+        "zh": "面對壓力，你有哪些暫時有效、長遠卻可能有代價的習慣？",
+        "en": "Which stress habits offer short-term relief but may cost you over time?"
+      },
+      "after": {
+        "zh": "壓力大時，你會做什麼傷身的事？",
+        "en": "What unhealthy things do you do when stressed?",
+        "followups": []
+      },
+      "revision_id": 838
+    },
+    {
+      "version_id": "QTS-045-V02",
+      "card_id": "QTS-045",
+      "collection": "self",
+      "before": {
+        "zh": "哪些時刻會讓你覺得，自己不是只在過日子，而是真正活著？",
+        "en": "When do you feel fully alive rather than simply getting through the day?"
+      },
+      "after": {
+        "zh": "做什麼時，你最有活力？",
+        "en": "When does life feel most vivid to you?",
+        "followups": []
+      },
+      "revision_id": 839
+    },
+    {
+      "version_id": "QTS-046-V02",
+      "card_id": "QTS-046",
+      "collection": "self",
+      "before": {
+        "zh": "在人群或關係裡，什麼最容易把你的精神耗盡？",
+        "en": "What tends to exhaust you when you spend time with others?"
+      },
+      "after": {
+        "zh": "和人相處時，什麼最讓你累？",
+        "en": "What tires you most when spending time with others?",
+        "followups": []
+      },
+      "revision_id": 840
+    },
+    {
+      "version_id": "QTS-047-V02",
+      "card_id": "QTS-047",
+      "collection": "self",
+      "before": {
+        "zh": "和人相處時，哪些經驗會讓你的能量增加？",
+        "en": "Which experiences with other people leave you more energized?"
+      },
+      "after": {
+        "zh": "和人相處時，什麼最讓你有精神？",
+        "en": "What gives you energy when spending time with others?",
+        "followups": []
+      },
+      "revision_id": 841
+    },
+    {
+      "version_id": "QTS-048-V02",
+      "card_id": "QTS-048",
+      "collection": "self",
+      "before": {
+        "zh": "你現在過的生活，有多少是自己真心想投入的？",
+        "en": "How much of your present life is spent on what you truly want to do?"
+      },
+      "after": {
+        "zh": "你現在有在做自己真正想做的事嗎？",
+        "en": "Are you doing what you truly want to do?",
+        "followups": []
+      },
+      "revision_id": 842
+    },
+    {
+      "version_id": "QTS-049-V02",
+      "card_id": "QTS-049",
+      "collection": "self",
+      "before": {
+        "zh": "你如何一邊與伴侶靠近，一邊保有自己的生活與選擇？",
+        "en": "How do you stay connected to a partner while keeping your own life and choices?"
+      },
+      "after": {
+        "zh": "有伴侶時，你怎麼保留自己的生活？",
+        "en": "How do you keep your own life within a relationship?",
+        "followups": []
+      },
+      "revision_id": 843
+    },
+    {
+      "version_id": "QTS-050-V02",
+      "card_id": "QTS-050",
+      "collection": "self",
+      "before": {
+        "zh": "忙碌的一天裡，你用什麼方式知道自己現在還好嗎？",
+        "en": "How do you notice how you are doing during a busy day?"
+      },
+      "after": {
+        "zh": "忙的時候，你會注意自己還好嗎？",
+        "en": "Do you check how you are doing when you are busy?",
+        "followups": []
+      },
+      "revision_id": 844
+    },
+    {
+      "version_id": "QTS-051-V02",
+      "card_id": "QTS-051",
+      "collection": "self",
+      "before": {
+        "zh": "你做過哪些不起眼的小事，伴侶卻特別珍惜？",
+        "en": "What small things you do are especially treasured by your partner?"
+      },
+      "after": {
+        "zh": "你做的哪個小動作，伴侶特別喜歡？",
+        "en": "Which small thing you do does your partner especially love?",
+        "followups": []
+      },
+      "revision_id": 845
+    },
+    {
+      "version_id": "QTS-052-V02",
+      "card_id": "QTS-052",
+      "collection": "self",
+      "before": {
+        "zh": "若生活能先調整一個地方，你最想從哪裡開始？",
+        "en": "If you could change one part of your life first, where would you begin?"
+      },
+      "after": {
+        "zh": "生活中只能先改一件事，你想改什麼？",
+        "en": "If you could change one thing in life, what would it be?",
+        "followups": []
+      },
+      "revision_id": 846
+    },
+    {
+      "version_id": "QTS-053-V02",
+      "card_id": "QTS-053",
+      "collection": "self",
+      "before": {
+        "zh": "哪一次別人的小小善待，至今仍留在你的心裡？",
+        "en": "What small kindness from someone else has stayed with you?"
+      },
+      "after": {
+        "zh": "別人做過哪件小事，讓你一直記得？",
+        "en": "What small kindness from someone else has stayed with you?",
+        "followups": []
+      },
+      "revision_id": 847
+    },
+    {
+      "version_id": "QTS-054-V02",
+      "card_id": "QTS-054",
+      "collection": "self",
+      "before": {
+        "zh": "為了讓對話中的彼此都安心，你最看重哪些溝通做法？",
+        "en": "Which communication practices matter most for helping both people feel safe?"
+      },
+      "after": {
+        "zh": "怎麼說話，會讓你和對方都安心？",
+        "en": "What way of talking helps both of you feel safe?",
+        "followups": []
+      },
+      "revision_id": 848
+    },
+    {
+      "version_id": "QTS-055-V02",
+      "card_id": "QTS-055",
+      "collection": "self",
+      "before": {
+        "zh": "你在做什麼時，常常一抬頭才發現時間已經過了？",
+        "en": "What absorbs you so completely that time slips by unnoticed?"
+      },
+      "after": {
+        "zh": "做什麼事時，你會忘記時間？",
+        "en": "What makes you lose track of time?",
+        "followups": []
+      },
+      "revision_id": 849
+    },
+    {
+      "version_id": "QTS-056-V02",
+      "card_id": "QTS-056",
+      "collection": "self",
+      "before": {
+        "zh": "壓力升高時，哪些日常做法能支持你的身心？",
+        "en": "Which everyday practices support your wellbeing when pressure rises?"
+      },
+      "after": {
+        "zh": "壓力大時，什麼習慣能好好幫到你？",
+        "en": "Which habits help you handle stress in a healthy way?",
+        "followups": []
+      },
+      "revision_id": 850
+    },
+    {
+      "version_id": "QTS-057-V02",
+      "card_id": "QTS-057",
+      "collection": "self",
+      "before": {
+        "zh": "哪些因素會點燃你的動力，又有哪些會讓它慢慢熄滅？",
+        "en": "What sparks your motivation, and what gradually extinguishes it?"
+      },
+      "after": {
+        "zh": "什麼會讓你有動力？",
+        "en": "What motivates you?",
+        "followups": [
+          {
+            "zh": "什麼會讓你失去動力？",
+            "en": "What takes your motivation away?"
+          }
+        ]
+      },
+      "revision_id": 851
+    },
+    {
+      "version_id": "QTS-058-V02",
+      "card_id": "QTS-058",
+      "collection": "self",
+      "before": {
+        "zh": "如果想讓自己在關係裡更成熟一點，你可以先改變什麼？",
+        "en": "What could you change first to become a more thoughtful partner?"
+      },
+      "after": {
+        "zh": "你想怎麼做，成為更好的伴侶？",
+        "en": "What would help you become a better partner?",
+        "followups": []
+      },
+      "revision_id": 852
+    },
+    {
+      "version_id": "QTS-059-V02",
+      "card_id": "QTS-059",
+      "collection": "self",
+      "before": {
+        "zh": "你如何辨別內在的提醒，是來自害怕，還是直覺？",
+        "en": "How do you distinguish an inner warning driven by fear from one driven by intuition?"
+      },
+      "after": {
+        "zh": "你怎麼分辨自己是在害怕，還是有直覺？",
+        "en": "How do you tell fear apart from intuition?",
+        "followups": []
+      },
+      "revision_id": 853
+    },
+    {
+      "version_id": "QTS-060-V02",
+      "card_id": "QTS-060",
+      "collection": "self",
+      "before": {
+        "zh": "哪些表達方式最能讓你傳達愛，也最能讓你接收到愛？",
+        "en": "Which forms of expression help you give and receive love most clearly?"
+      },
+      "after": {
+        "zh": "別人怎麼表達愛，你最有感覺？",
+        "en": "What expressions of love mean the most to you?",
+        "followups": [
+          {
+            "zh": "你通常怎麼表達愛？",
+            "en": "How do you usually express love?"
+          }
+        ]
+      },
+      "revision_id": 854
+    },
+    {
+      "version_id": "QTS-061-V02",
+      "card_id": "QTS-061",
+      "collection": "self",
+      "before": {
+        "zh": "你最容易用哪一種不完全真實的說法，替彼此保留餘地？",
+        "en": "What small untruth do you most often use to soften an interaction?"
+      },
+      "after": {
+        "zh": "你最常說哪種善意的謊？",
+        "en": "What kind of white lie do you tell most often?",
+        "followups": []
+      },
+      "revision_id": 855
+    },
+    {
+      "version_id": "QTS-062-V02",
+      "card_id": "QTS-062",
+      "collection": "self",
+      "before": {
+        "zh": "和自己相處時，你有多自在？哪些地方仍覺得彆扭？",
+        "en": "How at ease are you with yourself, and where do you still feel uncomfortable?"
+      },
+      "after": {
+        "zh": "你和自己相處時自在嗎？",
+        "en": "Do you feel at ease with yourself?",
+        "followups": [
+          {
+            "zh": "哪個地方最讓你不自在？",
+            "en": "What makes you feel uneasy?"
+          }
+        ]
+      },
+      "revision_id": 856
+    },
+    {
+      "version_id": "QTS-063-V02",
+      "card_id": "QTS-063",
+      "collection": "self",
+      "before": {
+        "zh": "什麼情境下，你最能清楚感覺到自己與內在的連結？",
+        "en": "In what situations do you feel most connected with your inner experience?"
+      },
+      "after": {
+        "zh": "你什麼時候最了解自己的感受？",
+        "en": "When do you feel most aware of your own feelings?",
+        "followups": []
+      },
+      "revision_id": 857
+    },
+    {
+      "version_id": "QTS-064-V02",
+      "card_id": "QTS-064",
+      "collection": "self",
+      "before": {
+        "zh": "如果能調整自身的一個面向，你會選哪一個？",
+        "en": "Which aspect of yourself would you choose to change?"
+      },
+      "after": {
+        "zh": "你最想改變自己的哪個地方？",
+        "en": "What would you most like to change about yourself?",
+        "followups": []
+      },
+      "revision_id": 858
+    },
+    {
+      "version_id": "QTS-065-V02",
+      "card_id": "QTS-065",
+      "collection": "self",
+      "before": {
+        "zh": "在你的生活裡，留給自己獨處的空間有多少？",
+        "en": "How much space do you make for time on your own?"
+      },
+      "after": {
+        "zh": "你有多久沒留時間給自己了？",
+        "en": "How long has it been since you made time for yourself?",
+        "followups": []
+      },
+      "revision_id": 859
+    },
+    {
+      "version_id": "QTS-066-V02",
+      "card_id": "QTS-066",
+      "collection": "self",
+      "before": {
+        "zh": "當你判斷自己值不值得被肯定時，心裡依據的是什麼？",
+        "en": "What do you use to judge whether you deserve to be valued?"
+      },
+      "after": {
+        "zh": "你怎麼判斷自己有沒有價值？",
+        "en": "How do you judge your own worth?",
+        "followups": []
+      },
+      "revision_id": 860
+    },
+    {
+      "version_id": "QTS-067-V02",
+      "card_id": "QTS-067",
+      "collection": "self",
+      "before": {
+        "zh": "曾有哪位帶領者，讓你體會到好的領導是什麼樣子？",
+        "en": "Who helped you understand what good leadership can look like?"
+      },
+      "after": {
+        "zh": "你遇過最好的主管是誰？",
+        "en": "Who is the best leader you have worked with?",
+        "followups": [
+          {
+            "zh": "他做了什麼讓你這樣覺得？",
+            "en": "What did they do that made you feel that way?"
+          }
+        ]
+      },
+      "revision_id": 861
+    },
+    {
+      "version_id": "QTS-068-V02",
+      "card_id": "QTS-068",
+      "collection": "self",
+      "before": {
+        "zh": "最近你做了哪個具體行動，讓自己受到照顧？",
+        "en": "What is one recent action through which you cared for yourself?"
+      },
+      "after": {
+        "zh": "你最近做了什麼來照顧自己？",
+        "en": "What have you done to care for yourself lately?",
+        "followups": []
+      },
+      "revision_id": 862
+    },
+    {
+      "version_id": "QTS-069-V02",
+      "card_id": "QTS-069",
+      "collection": "self",
+      "before": {
+        "zh": "當你忍不住想替別人修好人生時，你在期待什麼？",
+        "en": "What are you hoping for when you feel compelled to fix someone else's life?"
+      },
+      "after": {
+        "zh": "你會不會很想替別人解決問題？",
+        "en": "Do you often want to fix other people's problems?",
+        "followups": [
+          {
+            "zh": "你為什麼想幫他解決？",
+            "en": "Why do you want to fix them?"
+          }
+        ]
+      },
+      "revision_id": 863
+    },
+    {
+      "version_id": "QTS-070-V02",
+      "card_id": "QTS-070",
+      "collection": "self",
+      "before": {
+        "zh": "對於生命結束之後會如何，你有什麼想像或相信？",
+        "en": "What do you imagine or believe comes after life ends?"
+      },
+      "after": {
+        "zh": "你覺得人過世後會怎麼樣？",
+        "en": "What do you think happens after death?",
+        "followups": []
+      },
+      "revision_id": 864
+    },
+    {
+      "version_id": "QTS-071-V02",
+      "card_id": "QTS-071",
+      "collection": "self",
+      "before": {
+        "zh": "你會用哪些日常選擇，實踐自己所相信的誠信？",
+        "en": "Which everyday choices put your integrity into practice?"
+      },
+      "after": {
+        "zh": "你在哪件事上，做到了自己說過的話？",
+        "en": "When have you followed through on your own words?",
+        "followups": []
+      },
+      "revision_id": 865
+    },
+    {
+      "version_id": "QTS-072-V02",
+      "card_id": "QTS-072",
+      "collection": "self",
+      "before": {
+        "zh": "在哪些能力上，即使有表現或肯定，你仍懷疑自己其實不夠格？",
+        "en": "In which abilities do you doubt your legitimacy despite evidence of achievement?"
+      },
+      "after": {
+        "zh": "你在哪方面常覺得自己不夠格？",
+        "en": "Where do you often feel you do not deserve your place?",
+        "followups": []
+      },
+      "revision_id": 866
+    },
+    {
+      "version_id": "QTS-073-V02",
+      "card_id": "QTS-073",
+      "collection": "self",
+      "before": {
+        "zh": "什麼訊號會提醒你，現在的選擇是否貼近自己的心意？",
+        "en": "What signals tell you whether your choices align with what you truly want?"
+      },
+      "after": {
+        "zh": "你怎麼知道自己有沒有照著心意走？",
+        "en": "How do you know whether you are following your heart?",
+        "followups": []
+      },
+      "revision_id": 867
+    },
+    {
+      "version_id": "QTS-074-V02",
+      "card_id": "QTS-074",
+      "collection": "self",
+      "before": {
+        "zh": "和哪些人相處時，你需要特別費力才能放鬆？為什麼？",
+        "en": "Around whom do you struggle to relax, and why?"
+      },
+      "after": {
+        "zh": "和誰相處時，你比較不自在？",
+        "en": "Around whom do you feel uneasy?",
+        "followups": [
+          {
+            "zh": "是什麼讓你不自在？",
+            "en": "What makes you feel uneasy around them?"
+          }
+        ]
+      },
+      "revision_id": 868
+    },
+    {
+      "version_id": "QTS-075-V02",
+      "card_id": "QTS-075",
+      "collection": "self",
+      "before": {
+        "zh": "你自己的哪些需要，總是在忙碌或關係中被排到最後？",
+        "en": "Which of your needs are repeatedly pushed to the end of the line?"
+      },
+      "after": {
+        "zh": "你最常忽略自己的哪個需要？",
+        "en": "Which need of your own do you most often neglect?",
+        "followups": []
+      },
+      "revision_id": 869
+    },
+    {
+      "version_id": "QTS-076-V02",
+      "card_id": "QTS-076",
+      "collection": "self",
+      "before": {
+        "zh": "為了更永續地生活，你願意優先實踐哪些選擇？",
+        "en": "Which choices do you prioritize to live more sustainably?"
+      },
+      "after": {
+        "zh": "為了環境，你願意先改變哪個生活習慣？",
+        "en": "Which habit would you change first to live more sustainably?",
+        "followups": []
+      },
+      "revision_id": 870
+    },
+    {
+      "version_id": "QTS-077-V02",
+      "card_id": "QTS-077",
+      "collection": "self",
+      "before": {
+        "zh": "回顧生命中的重要轉折，誰曾帶給你深遠的影響？",
+        "en": "Who has had a lasting influence on important turns in your life?"
+      },
+      "after": {
+        "zh": "誰對你的人生影響最大？",
+        "en": "Who has most influenced your life?",
+        "followups": [
+          {
+            "zh": "他怎麼影響了你？",
+            "en": "How did they influence you?"
+          }
+        ]
+      },
+      "revision_id": 871
+    },
+    {
+      "version_id": "QTS-078-V02",
+      "card_id": "QTS-078",
+      "collection": "self",
+      "before": {
+        "zh": "對你而言，好好照顧自己會落實在哪些做法上？",
+        "en": "What does taking good care of yourself look like in practice?"
+      },
+      "after": {
+        "zh": "你平常怎麼照顧自己？",
+        "en": "How do you take care of yourself?",
+        "followups": []
+      },
+      "revision_id": 872
+    },
+    {
+      "version_id": "QTS-079-V02",
+      "card_id": "QTS-079",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些你曾看見卻沒有理會的訊號，後來讓你感到遺憾？",
+        "en": "Which warning signs did you notice but dismiss, only to regret it later?"
+      },
+      "after": {
+        "zh": "你曾忽略哪個警訊，後來很後悔？",
+        "en": "Which warning sign did you ignore and later regret?",
+        "followups": []
+      },
+      "revision_id": 873
+    },
+    {
+      "version_id": "QTS-080-V02",
+      "card_id": "QTS-080",
+      "collection": "self",
+      "before": {
+        "zh": "你是否相信有超越自己的力量？這份相信如何進入生活？",
+        "en": "Do you believe in something greater than yourself, and how does that belief enter daily life?"
+      },
+      "after": {
+        "zh": "你相信有超越自己的力量嗎？",
+        "en": "Do you believe in a power greater than yourself?",
+        "followups": [
+          {
+            "zh": "這份相信怎麼影響你的生活？",
+            "en": "How does that belief affect your life?"
+          }
+        ]
+      },
+      "revision_id": 874
+    },
+    {
+      "version_id": "QTS-081-V02",
+      "card_id": "QTS-081",
+      "collection": "self",
+      "before": {
+        "zh": "哪些共同活動能帶給你活力？哪些獨自進行的事也有同樣效果？",
+        "en": "Which shared activities energize you, and which solitary activities do the same?"
+      },
+      "after": {
+        "zh": "和別人一起做什麼，會讓你有精神？",
+        "en": "What do you enjoy doing with others that gives you energy?",
+        "followups": [
+          {
+            "zh": "一個人做什麼，也會讓你有精神？",
+            "en": "What gives you energy when you are alone?"
+          }
+        ]
+      },
+      "revision_id": 875
+    },
+    {
+      "version_id": "QTS-082-V02",
+      "card_id": "QTS-082",
+      "collection": "self",
+      "before": {
+        "zh": "當創意需要一個出口時，你通常會做什麼？",
+        "en": "What do you turn to when your creativity needs an outlet?"
+      },
+      "after": {
+        "zh": "你喜歡用什麼方式發揮創意？",
+        "en": "How do you like to express your creativity?",
+        "followups": []
+      },
+      "revision_id": 876
+    },
+    {
+      "version_id": "QTS-083-V02",
+      "card_id": "QTS-083",
+      "collection": "self",
+      "before": {
+        "zh": "你最深的不安通常指向什麼？你會如何因應它？",
+        "en": "What lies at the center of your insecurity, and how do you respond to it?"
+      },
+      "after": {
+        "zh": "你最沒有安全感的是什麼？",
+        "en": "What makes you feel most insecure?",
+        "followups": [
+          {
+            "zh": "你通常怎麼處理這份不安？",
+            "en": "How do you usually handle that insecurity?"
+          }
+        ]
+      },
+      "revision_id": 877
+    },
+    {
+      "version_id": "QTS-084-V02",
+      "card_id": "QTS-084",
+      "collection": "self",
+      "before": {
+        "zh": "怎樣的相處，才會讓你覺得彼此真正共享了一段好時光？",
+        "en": "What makes time spent together feel genuinely meaningful to you?"
+      },
+      "after": {
+        "zh": "怎樣的相處時間，對你才有意義？",
+        "en": "What makes time together meaningful to you?",
+        "followups": []
+      },
+      "revision_id": 878
+    },
+    {
+      "version_id": "QTS-085-V02",
+      "card_id": "QTS-085",
+      "collection": "self",
+      "before": {
+        "zh": "在整理與照料家的事情裡，哪些是你做起來最享受的？",
+        "en": "Which tasks involved in caring for your home do you enjoy?"
+      },
+      "after": {
+        "zh": "你最喜歡做哪種家事？",
+        "en": "Which household task do you enjoy most?",
+        "followups": []
+      },
+      "revision_id": 879
+    },
+    {
+      "version_id": "QTS-086-V02",
+      "card_id": "QTS-086",
+      "collection": "self",
+      "before": {
+        "zh": "最近一次向伴侶說出欣賞，是在什麼情境？",
+        "en": "What was happening the last time you expressed appreciation to your partner?"
+      },
+      "after": {
+        "zh": "你上次稱讚伴侶是什麼時候？",
+        "en": "When did you last compliment your partner?",
+        "followups": []
+      },
+      "revision_id": 880
+    },
+    {
+      "version_id": "QTS-087-V02",
+      "card_id": "QTS-087",
+      "collection": "self",
+      "before": {
+        "zh": "如果一段關係只能先守住三件重要的事，你會選哪些？",
+        "en": "Which three things would you most want a relationship to preserve?"
+      },
+      "after": {
+        "zh": "在一段關係裡，你最在乎什麼？",
+        "en": "What matters most to you in a relationship?",
+        "followups": [
+          {
+            "zh": "還有哪些事也很重要？",
+            "en": "What else matters to you?"
+          }
+        ]
+      },
+      "revision_id": 881
+    },
+    {
+      "version_id": "QTS-088-V02",
+      "card_id": "QTS-088",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些照顧自己的方式，會讓你特別期待？",
+        "en": "Which ways of caring for yourself do you especially look forward to?"
+      },
+      "after": {
+        "zh": "你最喜歡怎麼照顧自己？",
+        "en": "What is your favorite way to care for yourself?",
+        "followups": []
+      },
+      "revision_id": 882
+    },
+    {
+      "version_id": "QTS-089-V02",
+      "card_id": "QTS-089",
+      "collection": "self",
+      "before": {
+        "zh": "有哪個人生片段，你至今仍希望當時能有不同的選擇？",
+        "en": "Which part of your life do you still wish you had approached differently?"
+      },
+      "after": {
+        "zh": "人生裡，你最遺憾哪件事？",
+        "en": "What is your biggest regret in life?",
+        "followups": []
+      },
+      "revision_id": 883
+    },
+    {
+      "version_id": "QTS-090-V02",
+      "card_id": "QTS-090",
+      "collection": "self",
+      "before": {
+        "zh": "當你需要表明自己的界線時，哪些情境最讓你為難？",
+        "en": "In which situations is it hardest for you to state your boundaries?"
+      },
+      "after": {
+        "zh": "什麼時候，你最難跟別人說不？",
+        "en": "When is it hardest for you to say no?",
+        "followups": []
+      },
+      "revision_id": 884
+    },
+    {
+      "version_id": "QTS-091-V02",
+      "card_id": "QTS-091",
+      "collection": "self",
+      "before": {
+        "zh": "如果為目前的生活感受做個盤點，你滿意與不滿意的是什麼？",
+        "en": "Taking stock of your life today, what feels satisfying and what does not?"
+      },
+      "after": {
+        "zh": "你對現在的生活滿意嗎？",
+        "en": "Are you happy with your life now?",
+        "followups": [
+          {
+            "zh": "哪個部分最影響你的感受？",
+            "en": "Which part most affects how you feel?"
+          }
+        ]
+      },
+      "revision_id": 885
+    },
+    {
+      "version_id": "QTS-092-V02",
+      "card_id": "QTS-092",
+      "collection": "self",
+      "before": {
+        "zh": "你最近一次對自己說「這樣很好」，是為了什麼事？",
+        "en": "What prompted you to acknowledge something good about yourself most recently?"
+      },
+      "after": {
+        "zh": "你上次稱讚自己，是為了什麼事？",
+        "en": "What did you last praise yourself for?",
+        "followups": []
+      },
+      "revision_id": 886
+    },
+    {
+      "version_id": "QTS-093-V02",
+      "card_id": "QTS-093",
+      "collection": "self",
+      "before": {
+        "zh": "此刻有什麼，是你可以開始鬆手、不再一直背著的？",
+        "en": "What might you begin to release instead of continuing to carry it?"
+      },
+      "after": {
+        "zh": "你現在最需要放下什麼？",
+        "en": "What do you most need to let go of now?",
+        "followups": []
+      },
+      "revision_id": 887
+    },
+    {
+      "version_id": "QTS-094-V02",
+      "card_id": "QTS-094",
+      "collection": "self",
+      "before": {
+        "zh": "你有哪些做法，會讓自己離想去的方向越來越遠？",
+        "en": "What do you do that moves you away from where you want to go?"
+      },
+      "after": {
+        "zh": "你做過什麼，反而妨礙了自己？",
+        "en": "What have you done that got in your own way?",
+        "followups": []
+      },
+      "revision_id": 888
+    },
+    {
+      "version_id": "QTS-095-V02",
+      "card_id": "QTS-095",
+      "collection": "self",
+      "before": {
+        "zh": "向別人說明自己的需要時，你最難開口的是哪一部分？",
+        "en": "Which of your needs are hardest to put into words for another person?"
+      },
+      "after": {
+        "zh": "你最難說出口的需要是什麼？",
+        "en": "Which need is hardest for you to express?",
+        "followups": []
+      },
+      "revision_id": 889
+    },
+    {
+      "version_id": "QTS-096-V02",
+      "card_id": "QTS-096",
+      "collection": "self",
+      "before": {
+        "zh": "當身體讓你感到不安穩時，它可能需要你注意什麼？",
+        "en": "When your body feels restless, what might it need you to notice?"
+      },
+      "after": {
+        "zh": "坐立難安時，你的身體可能需要什麼？",
+        "en": "What might your body need when you feel restless?",
+        "followups": []
+      },
+      "revision_id": 890
+    },
+    {
+      "version_id": "QTS-097-V02",
+      "card_id": "QTS-097",
+      "collection": "self",
+      "before": {
+        "zh": "你的身心會透過什麼訊號，告訴你壓力正在累積？",
+        "en": "What signals from your body or mind tell you that pressure is building?"
+      },
+      "after": {
+        "zh": "壓力大時，你的身體會有什麼反應？",
+        "en": "How does your body react to stress?",
+        "followups": []
+      },
+      "revision_id": 891
+    },
+    {
+      "version_id": "QTS-098-V02",
+      "card_id": "QTS-098",
+      "collection": "self",
+      "before": {
+        "zh": "你怎麼看待自己作為伴侶的吸引力與價值？",
+        "en": "How do you see your own appeal and value as a partner?"
+      },
+      "after": {
+        "zh": "你覺得自己是個有吸引力的伴侶嗎？",
+        "en": "Do you see yourself as an appealing partner?",
+        "followups": [
+          {
+            "zh": "你為什麼這樣想？",
+            "en": "What makes you think that?"
+          }
+        ]
+      },
+      "revision_id": 892
+    },
+    {
+      "version_id": "QTS-099-V02",
+      "card_id": "QTS-099",
+      "collection": "self",
+      "before": {
+        "zh": "最近有哪個時刻，你發現自己又學會了一件事？",
+        "en": "When did you most recently realize you had learned something new?"
+      },
+      "after": {
+        "zh": "你最近學會了什麼新東西？",
+        "en": "What new thing have you learned recently?",
+        "followups": []
+      },
+      "revision_id": 893
+    },
+    {
+      "version_id": "QTS-100-V02",
+      "card_id": "QTS-100",
+      "collection": "self",
+      "before": {
+        "zh": "是哪些人、事或投入，讓你感覺活著有值得的地方？",
+        "en": "What people, pursuits, or experiences make life feel worthwhile to you?"
+      },
+      "after": {
+        "zh": "什麼讓你覺得生活有意義？",
+        "en": "What makes life feel meaningful to you?",
+        "followups": []
+      },
+      "revision_id": 894
+    },
+    {
+      "version_id": "QTS-101-V02",
+      "card_id": "QTS-101",
+      "collection": "self",
+      "before": {
+        "zh": "你為心裡的夢想，正在付出哪些實際行動？",
+        "en": "What are you doing now to move toward a dream you hold?"
+      },
+      "after": {
+        "zh": "為了夢想，你現在正在做什麼？",
+        "en": "What are you doing now to pursue your dream?",
+        "followups": []
+      },
+      "revision_id": 895
+    },
+    {
+      "version_id": "QTS-102-V02",
+      "card_id": "QTS-102",
+      "collection": "self",
+      "before": {
+        "zh": "當腦中一團亂時，你用什麼讓思路重新清晰？",
+        "en": "What helps your thinking clear when your mind feels cluttered?"
+      },
+      "after": {
+        "zh": "腦袋很亂時，什麼能幫你想清楚？",
+        "en": "What helps you think clearly when your mind feels cluttered?",
+        "followups": []
+      },
+      "revision_id": 896
+    },
+    {
+      "version_id": "QTS-103-V02",
+      "card_id": "QTS-103",
+      "collection": "self",
+      "before": {
+        "zh": "你想為生活增加什麼？目前的阻力又在哪裡？",
+        "en": "What would you like more of in life, and what stands in the way?"
+      },
+      "after": {
+        "zh": "你希望生活裡多一點什麼？",
+        "en": "What would you like more of in your life?",
+        "followups": [
+          {
+            "zh": "什麼讓你一直沒得到它？",
+            "en": "What has kept you from having it?"
+          }
+        ]
+      },
+      "revision_id": 897
+    },
+    {
+      "version_id": "QTS-104-V02",
+      "card_id": "QTS-104",
+      "collection": "self",
+      "before": {
+        "zh": "有沒有某段往來，讓你需要重新考慮彼此的距離？",
+        "en": "Is there a relationship in which you need to reconsider how close to remain?"
+      },
+      "after": {
+        "zh": "有沒有誰，是你需要保持距離的？",
+        "en": "Is there anyone you need to keep some distance from?",
+        "followups": []
+      },
+      "revision_id": 898
+    },
+    {
+      "version_id": "QTS-105-V02",
+      "card_id": "QTS-105",
+      "collection": "self",
+      "before": {
+        "zh": "身為朋友，你帶給彼此的珍貴之處是什麼？",
+        "en": "What is valuable about the way you show up as a friend?"
+      },
+      "after": {
+        "zh": "你覺得自己是個怎樣的朋友？",
+        "en": "What kind of friend do you think you are?",
+        "followups": []
+      },
+      "revision_id": 899
+    },
+    {
+      "version_id": "QTS-106-V02",
+      "card_id": "QTS-106",
+      "collection": "self",
+      "before": {
+        "zh": "有誰是你想更常相聚、卻始終沒能安排的人？什麼擋在中間？",
+        "en": "Whom would you like to see more often, and what keeps that from happening?"
+      },
+      "after": {
+        "zh": "你想多花時間陪誰？",
+        "en": "Whom would you like to spend more time with?",
+        "followups": [
+          {
+            "zh": "什麼讓你沒能這麼做？",
+            "en": "What has kept you from doing that?"
+          }
+        ]
+      },
+      "revision_id": 900
+    },
+    {
+      "version_id": "QTS-107-V03",
+      "card_id": "QTS-107",
+      "collection": "self",
+      "before": {
+        "zh": "當衝突出現，你通常會採取哪一種回應？",
+        "en": "What response do you usually reach for when conflict arises?"
+      },
+      "after": {
+        "zh": "和人起衝突時，你通常怎麼做？",
+        "en": "How do you usually respond to conflict?",
+        "followups": []
+      },
+      "revision_id": 901
+    },
+    {
+      "version_id": "QTS-107-V04",
+      "card_id": "QTS-107",
+      "collection": "self",
+      "before": {
+        "zh": "如果你和同學想法不一樣，你通常會怎麼回應？",
+        "en": "When you and a classmate see things differently, how do you usually respond?"
+      },
+      "after": {
+        "zh": "和同學意見不同時，你會怎麼做？",
+        "en": "What do you do when you disagree with a classmate?",
+        "followups": []
+      },
+      "revision_id": 902
+    },
+    {
+      "version_id": "QTS-108-V02",
+      "card_id": "QTS-108",
+      "collection": "self",
+      "before": {
+        "zh": "在父母身上，哪些特質是你真心欣賞的？",
+        "en": "Which qualities in your parents do you sincerely appreciate?"
+      },
+      "after": {
+        "zh": "你最欣賞父母哪個特質？",
+        "en": "Which quality do you most admire in your parents?",
+        "followups": []
+      },
+      "revision_id": 903
+    },
+    {
+      "version_id": "QTS-109-V02",
+      "card_id": "QTS-109",
+      "collection": "self",
+      "before": {
+        "zh": "當一天不太順利時，有什麼小事能幫你轉換心情？",
+        "en": "What small thing can shift your day when it is not going well?"
+      },
+      "after": {
+        "zh": "心情不好時，哪件小事能讓你好過一點？",
+        "en": "What small thing helps when you are having a bad day?",
+        "followups": []
+      },
+      "revision_id": 904
+    },
+    {
+      "version_id": "QTS-110-V02",
+      "card_id": "QTS-110",
+      "collection": "self",
+      "before": {
+        "zh": "想想自己的家，有哪三件事會讓你覺得喜歡？",
+        "en": "What are three things you appreciate about your home?"
+      },
+      "after": {
+        "zh": "家裡有什麼是你特別喜歡的？",
+        "en": "What do you especially like about your home?",
+        "followups": [
+          {
+            "zh": "還有哪些地方也讓你喜歡？",
+            "en": "What else do you like about it?"
+          }
+        ]
+      },
+      "revision_id": 905
+    },
+    {
+      "version_id": "QTS-111-V02",
+      "card_id": "QTS-111",
+      "collection": "self",
+      "before": {
+        "zh": "對你而言，日子要有什麼，才不只是把時間過完？",
+        "en": "What makes your days feel like living rather than merely passing time?"
+      },
+      "after": {
+        "zh": "怎樣的日子，會讓你覺得真的有在生活？",
+        "en": "What makes a day feel like more than just getting by?",
+        "followups": []
+      },
+      "revision_id": 906
+    },
+    {
+      "version_id": "QTS-112-V02",
+      "card_id": "QTS-112",
+      "collection": "self",
+      "before": {
+        "zh": "回想一個讓你很不好意思的經驗，當時發生了什麼？",
+        "en": "What happened during an experience that left you feeling especially embarrassed?"
+      },
+      "after": {
+        "zh": "你經歷過最尷尬的事是什麼？",
+        "en": "What is the most embarrassing thing you have experienced?",
+        "followups": []
+      },
+      "revision_id": 907
+    },
+    {
+      "version_id": "QTS-113-V02",
+      "card_id": "QTS-113",
+      "collection": "self",
+      "before": {
+        "zh": "如果替這星期保留幾個亮點，你會記下哪些好事？",
+        "en": "Which good moments would you keep as highlights of this week?"
+      },
+      "after": {
+        "zh": "這星期發生了什麼好事？",
+        "en": "What good thing happened this week?",
+        "followups": []
+      },
+      "revision_id": 908
+    },
+    {
+      "version_id": "QTS-114-V02",
+      "card_id": "QTS-114",
+      "collection": "self",
+      "before": {
+        "zh": "第一次接觸某個人時，你的注意力通常先落在哪裡？",
+        "en": "Where does your attention usually go when you first meet someone?"
+      },
+      "after": {
+        "zh": "第一次見面時，你最先注意對方什麼？",
+        "en": "What do you notice first when meeting someone?",
+        "followups": []
+      },
+      "revision_id": 909
+    },
+    {
+      "version_id": "QTS-115-V02",
+      "card_id": "QTS-115",
+      "collection": "self",
+      "before": {
+        "zh": "有什麼話題一打開，就能讓你想一直聊下去？",
+        "en": "Which topics make you want to keep a conversation going?"
+      },
+      "after": {
+        "zh": "你最喜歡聊什麼？",
+        "en": "What do you most enjoy talking about?",
+        "followups": []
+      },
+      "revision_id": 910
+    },
+    {
+      "version_id": "QTS-116-V02",
+      "card_id": "QTS-116",
+      "collection": "self",
+      "before": {
+        "zh": "什麼事情最容易碰到你的怒氣？請想出三個例子。",
+        "en": "What tends to trigger your anger? Think of three examples."
+      },
+      "after": {
+        "zh": "什麼事最容易讓你生氣？",
+        "en": "What most easily makes you angry?",
+        "followups": [
+          {
+            "zh": "還有什麼事也會讓你生氣？",
+            "en": "What else makes you angry?"
+          }
+        ]
+      },
+      "revision_id": 911
+    },
+    {
+      "version_id": "QTS-117-V02",
+      "card_id": "QTS-117",
+      "collection": "self",
+      "before": {
+        "zh": "你的快樂通常從哪些地方長出來？",
+        "en": "Where does happiness tend to come from in your life?"
+      },
+      "after": {
+        "zh": "什麼事會讓你開心？",
+        "en": "What brings you happiness?",
+        "followups": []
+      },
+      "revision_id": 912
+    },
+    {
+      "version_id": "QTS-118-V02",
+      "card_id": "QTS-118",
+      "collection": "self",
+      "before": {
+        "zh": "觀察自己的個性，你分別在哪些地方看見父親與母親的影子？",
+        "en": "Where do you recognize each parent's influence in your personality?"
+      },
+      "after": {
+        "zh": "你的個性哪裡像父母？",
+        "en": "In what ways is your personality like your parents'?",
+        "followups": []
+      },
+      "revision_id": 913
+    },
+    {
+      "version_id": "QTS-119-V02",
+      "card_id": "QTS-119",
+      "collection": "self",
+      "before": {
+        "zh": "有沒有某種氣味或聲音，是你特別偏愛的？",
+        "en": "Which smells or sounds do you feel especially drawn to?"
+      },
+      "after": {
+        "zh": "你最喜歡什麼氣味？",
+        "en": "What is your favorite smell?",
+        "followups": [
+          {
+            "zh": "你最喜歡什麼聲音？",
+            "en": "What is your favorite sound?"
+          }
+        ]
+      },
+      "revision_id": 914
+    },
+    {
+      "version_id": "QTS-120-V02",
+      "card_id": "QTS-120",
+      "collection": "self",
+      "before": {
+        "zh": "回想你最快樂的時刻，那時你正在經歷什麼？",
+        "en": "What is happening in the moments when you feel happiest?"
+      },
+      "after": {
+        "zh": "你什麼時候最快樂？",
+        "en": "When do you feel happiest?",
+        "followups": []
+      },
+      "revision_id": 915
+    },
+    {
+      "version_id": "QTS-121-V02",
+      "card_id": "QTS-121",
+      "collection": "self",
+      "before": {
+        "zh": "沒有必須完成的事時，你喜歡把時間花在哪裡？",
+        "en": "How do you like to spend time when nothing is required of you?"
+      },
+      "after": {
+        "zh": "有空時，你最喜歡做什麼？",
+        "en": "What do you most enjoy doing in your free time?",
+        "followups": []
+      },
+      "revision_id": 916
+    },
+    {
+      "version_id": "QTS-122-V02",
+      "card_id": "QTS-122",
+      "collection": "self",
+      "before": {
+        "zh": "一旦做錯了事，你內在通常會如何對待自己？",
+        "en": "How do you tend to treat yourself internally after making a mistake?"
+      },
+      "after": {
+        "zh": "做錯事時，你會怎麼對待自己？",
+        "en": "How do you treat yourself after a mistake?",
+        "followups": []
+      },
+      "revision_id": 917
+    },
+    {
+      "version_id": "QTS-123-V02",
+      "card_id": "QTS-123",
+      "collection": "self",
+      "before": {
+        "zh": "最近生活裡，哪一部分需要你特別用力才能撐過去？",
+        "en": "Which part of life is taking the most effort to get through right now?"
+      },
+      "after": {
+        "zh": "你最近覺得最難的事是什麼？",
+        "en": "What feels hardest in your life right now?",
+        "followups": []
+      },
+      "revision_id": 918
+    },
+    {
+      "version_id": "QTS-124-V02",
+      "card_id": "QTS-124",
+      "collection": "self",
+      "before": {
+        "zh": "如果別人日後回想起你，你覺得他們會記得什麼？",
+        "en": "What do you think people would remember about you if your life ended soon?"
+      },
+      "after": {
+        "zh": "生命結束後，別人會記得你什麼？",
+        "en": "What would people remember about you after your death?",
+        "followups": []
+      },
+      "revision_id": 919
+    },
+    {
+      "version_id": "QTS-125-V02",
+      "card_id": "QTS-125",
+      "collection": "self",
+      "before": {
+        "zh": "你會為自己安排哪些單純好玩的事情？",
+        "en": "What do you choose to do simply for enjoyment?"
+      },
+      "after": {
+        "zh": "你喜歡做什麼來找樂子？",
+        "en": "What do you like doing for fun?",
+        "followups": []
+      },
+      "revision_id": 920
+    },
+    {
+      "version_id": "QTS-126-V02",
+      "card_id": "QTS-126",
+      "collection": "self",
+      "before": {
+        "zh": "如果各選一個最突出的優點與弱點，你會怎麼描述自己？",
+        "en": "How would you describe your most prominent strength and weakness?"
+      },
+      "after": {
+        "zh": "你最大的優點是什麼？",
+        "en": "What is your greatest strength?",
+        "followups": [
+          {
+            "zh": "你最想改善哪個弱點？",
+            "en": "Which weakness would you most like to improve?"
+          }
+        ]
+      },
+      "revision_id": 921
+    },
+    {
+      "version_id": "QTS-127-V02",
+      "card_id": "QTS-127",
+      "collection": "self",
+      "before": {
+        "zh": "當心裡那個批判者出現，它最常挑你哪一種毛病？",
+        "en": "What does your inner critic most often find fault with?"
+      },
+      "after": {
+        "zh": "你最常在心裡責備自己什麼？",
+        "en": "What do you most often criticize yourself for?",
+        "followups": []
+      },
+      "revision_id": 922
+    },
+    {
+      "version_id": "QTS-128-V02",
+      "card_id": "QTS-128",
+      "collection": "self",
+      "before": {
+        "zh": "如果由你描繪理想住處，那會是一個怎樣的家？",
+        "en": "What kind of home would you describe as ideal for you?"
+      },
+      "after": {
+        "zh": "你理想中的家是什麼樣子？",
+        "en": "What would your ideal home be like?",
+        "followups": []
+      },
+      "revision_id": 923
+    },
+    {
+      "version_id": "QTS-129-V02",
+      "card_id": "QTS-129",
+      "collection": "self",
+      "before": {
+        "zh": "你所屬的國家，有哪五件事讓你覺得珍惜？",
+        "en": "What five things do you appreciate about your country?"
+      },
+      "after": {
+        "zh": "你喜歡自己國家的什麼？",
+        "en": "What do you appreciate about your country?",
+        "followups": [
+          {
+            "zh": "還有哪幾件事也值得珍惜？",
+            "en": "What else do you appreciate about it?"
+          }
+        ]
+      },
+      "revision_id": 924
+    },
+    {
+      "version_id": "QTS-130-V02",
+      "card_id": "QTS-130",
+      "collection": "self",
+      "before": {
+        "zh": "在你擁有的能力裡，哪一項最能發揮價值？",
+        "en": "Which of your abilities brings the greatest value?"
+      },
+      "after": {
+        "zh": "你最有用的一項本領是什麼？",
+        "en": "Which of your skills is most valuable?",
+        "followups": []
+      },
+      "revision_id": 925
+    },
+    {
+      "version_id": "QTS-131-V02",
+      "card_id": "QTS-131",
+      "collection": "self",
+      "before": {
+        "zh": "回看最近幾年，有哪些事讓你想對自己說聲做得好？",
+        "en": "Looking over recent years, what deserves your own acknowledgment?"
+      },
+      "after": {
+        "zh": "這幾年，哪件事最讓你為自己驕傲？",
+        "en": "What are you most proud of from the past few years?",
+        "followups": []
+      },
+      "revision_id": 926
+    },
+    {
+      "version_id": "QTS-132-V02",
+      "card_id": "QTS-132",
+      "collection": "self",
+      "before": {
+        "zh": "哪個反覆出現的習慣，是你現在想開始放下的？",
+        "en": "Which recurring habit would you like to begin letting go of?"
+      },
+      "after": {
+        "zh": "你最想改掉哪個習慣？",
+        "en": "Which habit would you most like to change?",
+        "followups": []
+      },
+      "revision_id": 927
+    },
+    {
+      "version_id": "QTS-133-V02",
+      "card_id": "QTS-133",
+      "collection": "self",
+      "before": {
+        "zh": "停在這一刻，你會如何描述內心正在流動的感受？",
+        "en": "Pausing right now, how would you describe the feelings moving through you?"
+      },
+      "after": {
+        "zh": "你現在是什麼心情？",
+        "en": "How are you feeling right now?",
+        "followups": []
+      },
+      "revision_id": 928
+    },
+    {
+      "version_id": "QTS-134-V02",
+      "card_id": "QTS-134",
+      "collection": "self",
+      "before": {
+        "zh": "如果想和家人共享一段好時光，你會提議做什麼？",
+        "en": "What would you suggest doing to enjoy meaningful time with your family?"
+      },
+      "after": {
+        "zh": "你喜歡和家人一起做什麼？",
+        "en": "What do you enjoy doing with your family?",
+        "followups": []
+      },
+      "revision_id": 929
+    },
+    {
+      "version_id": "QTS-135-V02",
+      "card_id": "QTS-135",
+      "collection": "self",
+      "before": {
+        "zh": "當你羨慕某個人時，最讓你在意的是對方的什麼？",
+        "en": "When you envy someone, what about their life draws your attention?"
+      },
+      "after": {
+        "zh": "你最羨慕誰？",
+        "en": "Whom do you envy most?",
+        "followups": [
+          {
+            "zh": "你羨慕他什麼？",
+            "en": "What do you envy about them?"
+          }
+        ]
+      },
+      "revision_id": 930
+    },
+    {
+      "version_id": "QTS-136-V02",
+      "card_id": "QTS-136",
+      "collection": "self",
+      "before": {
+        "zh": "現在住的地方，哪些部分合你心意，哪些不合？",
+        "en": "What does and does not suit you about where you live now?"
+      },
+      "after": {
+        "zh": "你喜歡現在住的地方嗎？",
+        "en": "Do you like where you live now?",
+        "followups": [
+          {
+            "zh": "哪個地方讓你喜歡或不喜歡？",
+            "en": "What makes you like or dislike it?"
+          }
+        ]
+      },
+      "revision_id": 931
+    },
+    {
+      "version_id": "QTS-137-V02",
+      "card_id": "QTS-137",
+      "collection": "self",
+      "before": {
+        "zh": "想起小時候，有哪段畫面會讓你心裡亮起來？",
+        "en": "Which childhood memory still brings you a sense of happiness?"
+      },
+      "after": {
+        "zh": "小時候，哪件事讓你最快樂？",
+        "en": "What made you happiest as a child?",
+        "followups": []
+      },
+      "revision_id": 932
+    },
+    {
+      "version_id": "QTS-138-V02",
+      "card_id": "QTS-138",
+      "collection": "self",
+      "before": {
+        "zh": "你自己的哪些性格，是你願意引以為傲的？",
+        "en": "Which aspects of your character are you proud to carry?"
+      },
+      "after": {
+        "zh": "你最為自己的哪個特質驕傲？",
+        "en": "Which personal quality are you most proud of?",
+        "followups": []
+      },
+      "revision_id": 933
+    },
+    {
+      "version_id": "QTS-139-V02",
+      "card_id": "QTS-139",
+      "collection": "self",
+      "before": {
+        "zh": "若由你打造一門生意，你會想提供什麼產品？",
+        "en": "If you built a business, what would you want it to sell?"
+      },
+      "after": {
+        "zh": "如果自己開公司，你想賣什麼？",
+        "en": "What would you sell if you started a company?",
+        "followups": []
+      },
+      "revision_id": 934
+    },
+    {
+      "version_id": "QTS-140-V02",
+      "card_id": "QTS-140",
+      "collection": "self",
+      "before": {
+        "zh": "現在生活裡，有什麼值得你停下來說一聲感謝？",
+        "en": "What in your life is worth pausing to feel thankful for today?"
+      },
+      "after": {
+        "zh": "你現在最想感謝什麼？",
+        "en": "What are you most grateful for right now?",
+        "followups": []
+      },
+      "revision_id": 935
+    },
+    {
+      "version_id": "QTS-141-V02",
+      "card_id": "QTS-141",
+      "collection": "self",
+      "before": {
+        "zh": "當你把時間往前推十年，你想像自己會過著怎樣的日常？",
+        "en": "If you picture yourself ten years from now, what might your days involve?"
+      },
+      "after": {
+        "zh": "你希望十年後的自己在做什麼？",
+        "en": "What would you like to be doing ten years from now?",
+        "followups": []
+      },
+      "revision_id": 936
+    },
+    {
+      "version_id": "QTS-142-V02",
+      "card_id": "QTS-142",
+      "collection": "self",
+      "before": {
+        "zh": "只選三個詞介紹自己，你希望別人聽見哪三個？",
+        "en": "Which three words would you choose to introduce who you are?"
+      },
+      "after": {
+        "zh": "用三個詞，你會怎麼形容自己？",
+        "en": "Which three words would you use to describe yourself?",
+        "followups": []
+      },
+      "revision_id": 937
+    },
+    {
+      "version_id": "QTS-143-V02",
+      "card_id": "QTS-143",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些事情是你做起來特別有把握的？",
+        "en": "What do you feel particularly capable of doing?"
+      },
+      "after": {
+        "zh": "你最擅長做什麼？",
+        "en": "What are you best at?",
+        "followups": []
+      },
+      "revision_id": 938
+    },
+    {
+      "version_id": "QTS-144-V02",
+      "card_id": "QTS-144",
+      "collection": "self",
+      "before": {
+        "zh": "當情緒起伏很大時，什麼能幫你回到比較穩定的狀態？",
+        "en": "What helps you regain steadiness when your emotions run high?"
+      },
+      "after": {
+        "zh": "心情很亂時，你怎麼讓自己平靜？",
+        "en": "How do you calm yourself when you feel upset?",
+        "followups": []
+      },
+      "revision_id": 939
+    },
+    {
+      "version_id": "QTS-145-V02",
+      "card_id": "QTS-145",
+      "collection": "self",
+      "before": {
+        "zh": "想對自己表達喜歡，你會先說出哪三個地方？",
+        "en": "What three things about yourself would you first name with affection?"
+      },
+      "after": {
+        "zh": "你最喜歡自己的哪個地方？",
+        "en": "What do you like most about yourself?",
+        "followups": [
+          {
+            "zh": "還有哪些地方也讓你喜歡？",
+            "en": "What else do you like about yourself?"
+          }
+        ]
+      },
+      "revision_id": 940
+    },
+    {
+      "version_id": "QTS-146-V02",
+      "card_id": "QTS-146",
+      "collection": "self",
+      "before": {
+        "zh": "若居住地不受限制，你最想在哪裡展開生活？",
+        "en": "Where would you choose to live if location were entirely open to you?"
+      },
+      "after": {
+        "zh": "如果能住在任何地方，你想住哪裡？",
+        "en": "Where would you live if you could choose anywhere?",
+        "followups": []
+      },
+      "revision_id": 941
+    },
+    {
+      "version_id": "QTS-147-V02",
+      "card_id": "QTS-147",
+      "collection": "self",
+      "before": {
+        "zh": "最近有哪個片刻，讓你忍不住笑出來？",
+        "en": "What recent moment made you laugh despite yourself?"
+      },
+      "after": {
+        "zh": "最近什麼事讓你笑了？",
+        "en": "What made you laugh recently?",
+        "followups": []
+      },
+      "revision_id": 942
+    },
+    {
+      "version_id": "QTS-148-V02",
+      "card_id": "QTS-148",
+      "collection": "self",
+      "before": {
+        "zh": "如果可以為自己新增一項本領，你想練會什麼？",
+        "en": "What ability would you like to add to what you can do?"
+      },
+      "after": {
+        "zh": "你最想學會什麼？",
+        "en": "What would you most like to learn?",
+        "followups": []
+      },
+      "revision_id": 943
+    },
+    {
+      "version_id": "QTS-149-V02",
+      "card_id": "QTS-149",
+      "collection": "self",
+      "before": {
+        "zh": "什麼樣的特質，會讓你願意把一個人當作好朋友？",
+        "en": "What qualities make you want to trust someone as a good friend?"
+      },
+      "after": {
+        "zh": "你覺得好朋友最重要的特質是什麼？",
+        "en": "Which quality matters most in a good friend?",
+        "followups": []
+      },
+      "revision_id": 944
+    },
+    {
+      "version_id": "QTS-150-V02",
+      "card_id": "QTS-150",
+      "collection": "self",
+      "before": {
+        "zh": "你的家人通常會從哪些行動感受到你的愛？",
+        "en": "Through which actions can your family experience your love?"
+      },
+      "after": {
+        "zh": "你怎麼讓家人知道你愛他們？",
+        "en": "How do you express love to your family?",
+        "followups": []
+      },
+      "revision_id": 945
+    },
+    {
+      "version_id": "QTS-151-V02",
+      "card_id": "QTS-151",
+      "collection": "self",
+      "before": {
+        "zh": "當身邊沒有人陪伴時，你會經歷怎樣的感受？",
+        "en": "What feelings arise when you spend time without company?"
+      },
+      "after": {
+        "zh": "一個人的時候，你覺得怎麼樣？",
+        "en": "How do you feel when you are alone?",
+        "followups": []
+      },
+      "revision_id": 946
+    },
+    {
+      "version_id": "QTS-152-V02",
+      "card_id": "QTS-152",
+      "collection": "self",
+      "before": {
+        "zh": "回到去年，有哪件沒做的事會讓你希望自己曾經試過？",
+        "en": "What did you leave undone last year that you now wish you had tried?"
+      },
+      "after": {
+        "zh": "去年有哪件事沒做，讓你很遺憾？",
+        "en": "What do you regret not doing last year?",
+        "followups": []
+      },
+      "revision_id": 947
+    },
+    {
+      "version_id": "QTS-153-V02",
+      "card_id": "QTS-153",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些事情，只要想到能去做，就會讓你心生喜歡？",
+        "en": "Which activities appeal to you simply at the thought of doing them?"
+      },
+      "after": {
+        "zh": "你最喜歡做什麼事？",
+        "en": "What do you most love doing?",
+        "followups": []
+      },
+      "revision_id": 948
+    },
+    {
+      "version_id": "QTS-154-V02",
+      "card_id": "QTS-154",
+      "collection": "self",
+      "before": {
+        "zh": "面對日常起伏，你用什麼幫自己維持較正向的眼光？",
+        "en": "What helps you maintain a constructive outlook through everyday ups and downs?"
+      },
+      "after": {
+        "zh": "不順心時，你怎麼幫自己往好處想？",
+        "en": "What helps you keep a positive outlook when things go wrong?",
+        "followups": []
+      },
+      "revision_id": 949
+    },
+    {
+      "version_id": "QTS-155-V02",
+      "card_id": "QTS-155",
+      "collection": "self",
+      "before": {
+        "zh": "一個空間要有什麼，才會讓你覺得自己回到了家？",
+        "en": "What makes a place feel like home to you?"
+      },
+      "after": {
+        "zh": "什麼會讓一個地方有家的感覺？",
+        "en": "What makes a place feel like home?",
+        "followups": []
+      },
+      "revision_id": 950
+    },
+    {
+      "version_id": "QTS-156-V02",
+      "card_id": "QTS-156",
+      "collection": "self",
+      "before": {
+        "zh": "你是在什麼年紀、因為什麼經驗，開始把自己看作大人？",
+        "en": "At what age, and through what experience, did you begin to see yourself as an adult?"
+      },
+      "after": {
+        "zh": "你什麼時候開始覺得自己是大人？",
+        "en": "When did you begin to feel like an adult?",
+        "followups": [
+          {
+            "zh": "那時發生了什麼事？",
+            "en": "What happened at that time?"
+          }
+        ]
+      },
+      "revision_id": 951
+    },
+    {
+      "version_id": "QTS-157-V02",
+      "card_id": "QTS-157",
+      "collection": "self",
+      "before": {
+        "zh": "你會怎麼形容自己感受他人情緒的敏銳程度？",
+        "en": "How would you describe your sensitivity to other people's emotions?"
+      },
+      "after": {
+        "zh": "你容易感受到別人的情緒嗎？",
+        "en": "Do you easily pick up on other people's emotions?",
+        "followups": []
+      },
+      "revision_id": 952
+    },
+    {
+      "version_id": "QTS-158-V02",
+      "card_id": "QTS-158",
+      "collection": "self",
+      "before": {
+        "zh": "和伴侶相處時，你在哪些時刻感到自己被理解、被重視與被愛？",
+        "en": "When do you feel understood, valued, and loved in your partnership?"
+      },
+      "after": {
+        "zh": "你有感受到伴侶對你的關心嗎？",
+        "en": "Do you feel cared for by your partner?",
+        "followups": [
+          {
+            "zh": "什麼事讓你有這種感覺？",
+            "en": "What makes you feel that way?"
+          }
+        ]
+      },
+      "revision_id": 953
+    },
+    {
+      "version_id": "QTS-159-V02",
+      "card_id": "QTS-159",
+      "collection": "self",
+      "before": {
+        "zh": "從伴侶的角度看，你帶來了多少理解、聆聽、珍惜與愛？",
+        "en": "From your partner's perspective, how much understanding, listening, appreciation, and love do you offer?"
+      },
+      "after": {
+        "zh": "你覺得伴侶有感受到你的關心嗎？",
+        "en": "Do you think your partner feels cared for by you?",
+        "followups": [
+          {
+            "zh": "你怎麼知道的？",
+            "en": "What makes you think so?"
+          }
+        ]
+      },
+      "revision_id": 954
+    },
+    {
+      "version_id": "QTS-160-V02",
+      "card_id": "QTS-160",
+      "collection": "self",
+      "before": {
+        "zh": "有沒有一次你傷害了別人，卻一直沒有說出道歉？",
+        "en": "Is there a time you hurt someone but never offered an apology?"
+      },
+      "after": {
+        "zh": "有沒有一次，你傷了人卻沒道歉？",
+        "en": "Have you ever hurt someone without apologizing?",
+        "followups": []
+      },
+      "revision_id": 955
+    },
+    {
+      "version_id": "QTS-161-V02",
+      "card_id": "QTS-161",
+      "collection": "self",
+      "before": {
+        "zh": "哪些曾經難熬的經驗，如今成了你能感謝的一部分？",
+        "en": "Which difficult experiences can you now look back on with gratitude?"
+      },
+      "after": {
+        "zh": "哪段苦日子，是你現在反而會感謝的？",
+        "en": "Which difficult time are you now grateful to have experienced?",
+        "followups": []
+      },
+      "revision_id": 956
+    },
+    {
+      "version_id": "QTS-162-V02",
+      "card_id": "QTS-162",
+      "collection": "self",
+      "before": {
+        "zh": "回想一次不容易的界線表達，你當時如何把它說出來？",
+        "en": "Recall a difficult boundary you set. How did you express it?"
+      },
+      "after": {
+        "zh": "你曾在哪件事上，勇敢說出自己的界線？",
+        "en": "When did you speak up about a difficult boundary?",
+        "followups": []
+      },
+      "revision_id": 957
+    },
+    {
+      "version_id": "QTS-163-V02",
+      "card_id": "QTS-163",
+      "collection": "self",
+      "before": {
+        "zh": "當你想起「有人愛我」，心中先浮現的是誰？",
+        "en": "Who comes to mind when you think of being loved?"
+      },
+      "after": {
+        "zh": "你覺得誰最愛你？",
+        "en": "Who makes you feel most loved?",
+        "followups": []
+      },
+      "revision_id": 958
+    },
+    {
+      "version_id": "QTS-164-V02",
+      "card_id": "QTS-164",
+      "collection": "self",
+      "before": {
+        "zh": "哪個當時未能如願的結果，後來讓你覺得反而是件好事？",
+        "en": "Which disappointment later turned out to be fortunate?"
+      },
+      "after": {
+        "zh": "哪件當時沒如願的事，後來反而是好事？",
+        "en": "What disappointment later turned out to be a good thing?",
+        "followups": []
+      },
+      "revision_id": 959
+    },
+    {
+      "version_id": "QTS-165-V02",
+      "card_id": "QTS-165",
+      "collection": "self",
+      "before": {
+        "zh": "別人給過你的哪一句提醒，讓你到現在仍覺得受用？",
+        "en": "What advice from someone else has remained useful to you?"
+      },
+      "after": {
+        "zh": "你聽過最受用的建議是什麼？",
+        "en": "What is the most useful advice you have received?",
+        "followups": []
+      },
+      "revision_id": 960
+    },
+    {
+      "version_id": "QTS-166-V02",
+      "card_id": "QTS-166",
+      "collection": "self",
+      "before": {
+        "zh": "盤點去年，你為自己累積了哪些新的能力？",
+        "en": "What new abilities did you build during the past year?"
+      },
+      "after": {
+        "zh": "去年你學會了什麼新本領？",
+        "en": "What new skill did you learn last year?",
+        "followups": []
+      },
+      "revision_id": 961
+    },
+    {
+      "version_id": "QTS-167-V02",
+      "card_id": "QTS-167",
+      "collection": "self",
+      "before": {
+        "zh": "當你不想面對內在時，最容易把自己丟進哪種活動？",
+        "en": "Which activities do you turn to when you want to avoid facing yourself?"
+      },
+      "after": {
+        "zh": "不想面對自己時，你通常會去做什麼？",
+        "en": "What do you do when you want to avoid facing yourself?",
+        "followups": []
+      },
+      "revision_id": 962
+    },
+    {
+      "version_id": "QTS-168-V02",
+      "card_id": "QTS-168",
+      "collection": "self",
+      "before": {
+        "zh": "有沒有一件你做過的善事，即使沒有人發現，也仍值得記得？",
+        "en": "What unnoticed act of kindness have you done that is still worth remembering?"
+      },
+      "after": {
+        "zh": "你做過哪件沒人知道的好事？",
+        "en": "What kind thing have you done without anyone noticing?",
+        "followups": []
+      },
+      "revision_id": 963
+    },
+    {
+      "version_id": "QTS-169-V02",
+      "card_id": "QTS-169",
+      "collection": "self",
+      "before": {
+        "zh": "如果只調整一個日常習慣，哪個最可能改善你的生活？",
+        "en": "Which single habit change could most improve your day-to-day life?"
+      },
+      "after": {
+        "zh": "改變哪個習慣，能讓你過得更好？",
+        "en": "Which habit change would make your life better?",
+        "followups": []
+      },
+      "revision_id": 964
+    },
+    {
+      "version_id": "QTS-170-V02",
+      "card_id": "QTS-170",
+      "collection": "self",
+      "before": {
+        "zh": "面向接下來的一年，你想朝哪些目標前進？",
+        "en": "What would you like to work toward in the coming year?"
+      },
+      "after": {
+        "zh": "明年你最想完成什麼？",
+        "en": "What would you most like to accomplish next year?",
+        "followups": []
+      },
+      "revision_id": 965
+    },
+    {
+      "version_id": "QTS-171-V02",
+      "card_id": "QTS-171",
+      "collection": "self",
+      "before": {
+        "zh": "把眼光放遠，你希望逐步完成的三件大事是什麼？",
+        "en": "Looking further ahead, what are three things you hope to accomplish?"
+      },
+      "after": {
+        "zh": "未來幾年，你最想完成什麼？",
+        "en": "What would you most like to accomplish in the years ahead?",
+        "followups": [
+          {
+            "zh": "還有哪些長期目標？",
+            "en": "What other long-term goals do you have?"
+          }
+        ]
+      },
+      "revision_id": 966
+    },
+    {
+      "version_id": "QTS-172-V02",
+      "card_id": "QTS-172",
+      "collection": "self",
+      "before": {
+        "zh": "你的熱情最容易在哪些事情上被喚醒？",
+        "en": "What most readily awakens your enthusiasm?"
+      },
+      "after": {
+        "zh": "什麼事最能讓你充滿熱情？",
+        "en": "What makes you feel most passionate?",
+        "followups": []
+      },
+      "revision_id": 967
+    },
+    {
+      "version_id": "QTS-173-V02",
+      "card_id": "QTS-173",
+      "collection": "self",
+      "before": {
+        "zh": "哪一件你曾完成的事，讓你最深刻地感到不容易？",
+        "en": "Which thing you have done felt most difficult to accomplish?"
+      },
+      "after": {
+        "zh": "你做過最困難的事是什麼？",
+        "en": "What is the hardest thing you have done?",
+        "followups": []
+      },
+      "revision_id": 968
+    },
+    {
+      "version_id": "QTS-174-V02",
+      "card_id": "QTS-174",
+      "collection": "self",
+      "before": {
+        "zh": "童年的哪些部分，是你現在仍會想念的？",
+        "en": "What parts of childhood do you still miss?"
+      },
+      "after": {
+        "zh": "你最想念小時候的什麼？",
+        "en": "What do you miss most about childhood?",
+        "followups": []
+      },
+      "revision_id": 969
+    },
+    {
+      "version_id": "QTS-175-V02",
+      "card_id": "QTS-175",
+      "collection": "self",
+      "before": {
+        "zh": "若為人生挑三個值得標記的高光時刻，你會選哪些？",
+        "en": "Which three moments would you mark as highlights of your life?"
+      },
+      "after": {
+        "zh": "人生裡，哪個時刻最值得你記住？",
+        "en": "Which moment in your life is most worth remembering?",
+        "followups": [
+          {
+            "zh": "還有哪些重要的時刻？",
+            "en": "What other moments matter to you?"
+          }
+        ]
+      },
+      "revision_id": 970
+    },
+    {
+      "version_id": "QTS-176-V02",
+      "card_id": "QTS-176",
+      "collection": "self",
+      "before": {
+        "zh": "檢視自己的消費，有哪些地方花費已超過你想要的程度？",
+        "en": "Where has your spending gone beyond what you would prefer?"
+      },
+      "after": {
+        "zh": "你覺得自己在哪裡花太多錢？",
+        "en": "Where do you think you spend too much money?",
+        "followups": []
+      },
+      "revision_id": 971
+    },
+    {
+      "version_id": "QTS-177-V02",
+      "card_id": "QTS-177",
+      "collection": "self",
+      "before": {
+        "zh": "哪個企業的做法讓你欣賞？你欣賞的是什麼？",
+        "en": "Which company do you admire, and what earns that admiration?"
+      },
+      "after": {
+        "zh": "你最欣賞哪家公司？",
+        "en": "Which company do you most admire?",
+        "followups": [
+          {
+            "zh": "你欣賞它什麼？",
+            "en": "What do you admire about it?"
+          }
+        ]
+      },
+      "revision_id": 972
+    },
+    {
+      "version_id": "QTS-178-V02",
+      "card_id": "QTS-178",
+      "collection": "self",
+      "before": {
+        "zh": "如果用五個關鍵詞勾勒合適的伴侶，你會選什麼？",
+        "en": "Which five words capture the partner you would hope to have?"
+      },
+      "after": {
+        "zh": "你理想中的伴侶有什麼特質？",
+        "en": "What qualities would your ideal partner have?",
+        "followups": []
+      },
+      "revision_id": 973
+    },
+    {
+      "version_id": "QTS-179-V02",
+      "card_id": "QTS-179",
+      "collection": "self",
+      "before": {
+        "zh": "假如你替自己的人生故事命名，書名或片名會是什麼？",
+        "en": "What title would you give the story of your life?"
+      },
+      "after": {
+        "zh": "如果人生是一部電影，你會取什麼片名？",
+        "en": "What title would you give a movie about your life?",
+        "followups": []
+      },
+      "revision_id": 974
+    },
+    {
+      "version_id": "QTS-180-V02",
+      "card_id": "QTS-180",
+      "collection": "self",
+      "before": {
+        "zh": "是否有人反覆否定你的經驗，讓你開始懷疑自己的判斷？",
+        "en": "Does anyone repeatedly deny your experience in ways that make you doubt your judgment?"
+      },
+      "after": {
+        "zh": "有沒有人常讓你懷疑自己的記憶或感受？",
+        "en": "Does anyone often make you doubt your memories or feelings?",
+        "followups": []
+      },
+      "revision_id": 975
+    },
+    {
+      "version_id": "QTS-181-V02",
+      "card_id": "QTS-181",
+      "collection": "self",
+      "before": {
+        "zh": "想像站在人生最後回望，你會想把什麼提醒留給別人？",
+        "en": "Looking back at the end of life, what guidance would you want to leave others?"
+      },
+      "after": {
+        "zh": "人生走到最後，你想留給別人什麼話？",
+        "en": "What would you want to tell others at the end of your life?",
+        "followups": []
+      },
+      "revision_id": 976
+    },
+    {
+      "version_id": "QTS-182-V02",
+      "card_id": "QTS-182",
+      "collection": "self",
+      "before": {
+        "zh": "想到一早要投入工作，你通常抱著怎樣的心情？",
+        "en": "What feelings do you usually have about starting your workday?"
+      },
+      "after": {
+        "zh": "想到要上班，你通常是什麼心情？",
+        "en": "How do you usually feel about going to work?",
+        "followups": []
+      },
+      "revision_id": 977
+    },
+    {
+      "version_id": "QTS-183-V02",
+      "card_id": "QTS-183",
+      "collection": "self",
+      "before": {
+        "zh": "生活中有哪些依賴，讓你發現自己不容易說停就停？",
+        "en": "What dependencies in your life are difficult for you to stop when you choose?"
+      },
+      "after": {
+        "zh": "你有什麼明知該停，卻很難停下來的習慣？",
+        "en": "What habit is hard to stop even when you want to?",
+        "followups": []
+      },
+      "revision_id": 978
+    },
+    {
+      "version_id": "QTS-184-V02",
+      "card_id": "QTS-184",
+      "collection": "self",
+      "before": {
+        "zh": "在伴侶關係裡，你渴望多得到什麼，卻還沒有表達？是什麼讓你停住？",
+        "en": "What do you wish to receive from your partner but have not voiced, and what holds you back?"
+      },
+      "after": {
+        "zh": "你希望伴侶多為你做什麼？",
+        "en": "What would you like your partner to do more of?",
+        "followups": [
+          {
+            "zh": "是什麼讓你還沒說出口？",
+            "en": "What has kept you from saying it?"
+          }
+        ]
+      },
+      "revision_id": 979
+    },
+    {
+      "version_id": "QTS-185-V02",
+      "card_id": "QTS-185",
+      "collection": "self",
+      "before": {
+        "zh": "哪一次看似走不通的經驗，後來替你打開了成功的路？",
+        "en": "Which apparent dead end later opened a path to success for you?"
+      },
+      "after": {
+        "zh": "哪次失敗，後來反而幫你成功？",
+        "en": "When did a failure help you succeed later?",
+        "followups": []
+      },
+      "revision_id": 980
+    },
+    {
+      "version_id": "QTS-186-V02",
+      "card_id": "QTS-186",
+      "collection": "self",
+      "before": {
+        "zh": "你通常在什麼時候，會特別想把事情完全掌握在手裡？",
+        "en": "When do you most strongly want to keep everything under your control?"
+      },
+      "after": {
+        "zh": "你在什麼時候最想控制一切？",
+        "en": "When do you most want to control everything?",
+        "followups": []
+      },
+      "revision_id": 981
+    },
+    {
+      "version_id": "QTS-187-V02",
+      "card_id": "QTS-187",
+      "collection": "self",
+      "before": {
+        "zh": "若把人生裡的重要事物重新排序，什麼會在最前面？",
+        "en": "What would come first if you reordered what matters most in your life?"
+      },
+      "after": {
+        "zh": "對你來說，人生最重要的是什麼？",
+        "en": "What matters most to you in life?",
+        "followups": []
+      },
+      "revision_id": 982
+    },
+    {
+      "version_id": "QTS-188-V02",
+      "card_id": "QTS-188",
+      "collection": "self",
+      "before": {
+        "zh": "有哪些極私密的事，是你選擇不向任何人揭露的？你怎麼看待這個選擇？",
+        "en": "What deeply private matters do you choose not to disclose, and how do you understand that choice?"
+      },
+      "after": {
+        "zh": "什麼會讓你決定，把一件事留給自己？",
+        "en": "What makes you decide to keep something to yourself?",
+        "followups": []
+      },
+      "revision_id": 983
+    },
+    {
+      "version_id": "QTS-189-V02",
+      "card_id": "QTS-189",
+      "collection": "self",
+      "before": {
+        "zh": "哪一次你壓下了內心的聲音，事後卻希望自己曾經聽它？",
+        "en": "When did you silence your own wishes and later wish you had listened?"
+      },
+      "after": {
+        "zh": "哪次你沒照自己的心意走，後來很後悔？",
+        "en": "When did you regret not following your heart?",
+        "followups": []
+      },
+      "revision_id": 984
+    },
+    {
+      "version_id": "QTS-190-V02",
+      "card_id": "QTS-190",
+      "collection": "self",
+      "before": {
+        "zh": "對方做些什麼時，你最容易感覺到愛正朝自己而來？",
+        "en": "What actions make another person's love most tangible to you?"
+      },
+      "after": {
+        "zh": "別人做什麼，最讓你覺得被愛？",
+        "en": "What makes you feel most loved?",
+        "followups": []
+      },
+      "revision_id": 985
+    },
+    {
+      "version_id": "QTS-191-V02",
+      "card_id": "QTS-191",
+      "collection": "self",
+      "before": {
+        "zh": "如果想讓自己盡快安定一些，你會先做什麼？",
+        "en": "What would you do first to help yourself settle more quickly?"
+      },
+      "after": {
+        "zh": "做什麼能讓你很快平靜下來？",
+        "en": "What helps you calm down quickly?",
+        "followups": []
+      },
+      "revision_id": 986
+    },
+    {
+      "version_id": "QTS-192-V02",
+      "card_id": "QTS-192",
+      "collection": "self",
+      "before": {
+        "zh": "你會在哪些人生面向，認可自己已經走出了成果？",
+        "en": "In which areas of life can you recognize the success you have built?"
+      },
+      "after": {
+        "zh": "你覺得自己在哪方面做得不錯？",
+        "en": "In which part of life do you feel successful?",
+        "followups": []
+      },
+      "revision_id": 987
+    },
+    {
+      "version_id": "QTS-193-V02",
+      "card_id": "QTS-193",
+      "collection": "self",
+      "before": {
+        "zh": "回想最近一次開口請人幫忙，是在什麼時候、為了什麼事？",
+        "en": "When did you last ask for help, and what did you need?"
+      },
+      "after": {
+        "zh": "你上次找人幫忙是什麼時候？",
+        "en": "When did you last ask for help?",
+        "followups": []
+      },
+      "revision_id": 988
+    },
+    {
+      "version_id": "QTS-194-V02",
+      "card_id": "QTS-194",
+      "collection": "self",
+      "before": {
+        "zh": "如果有機會和初入職場的自己交談，你最想說什麼？",
+        "en": "What would you most want to tell yourself at the beginning of your career?"
+      },
+      "after": {
+        "zh": "剛開始工作時，你最希望有人提醒你什麼？",
+        "en": "What do you wish someone had told you when you started working?",
+        "followups": []
+      },
+      "revision_id": 989
+    },
+    {
+      "version_id": "QTS-195-V02",
+      "card_id": "QTS-195",
+      "collection": "self",
+      "before": {
+        "zh": "在你擁有的物品中，哪一件最難被取代？它承載了什麼？",
+        "en": "Which possession would be hardest to replace, and what does it hold for you?"
+      },
+      "after": {
+        "zh": "你最珍惜哪件東西？",
+        "en": "Which possession do you treasure most?",
+        "followups": [
+          {
+            "zh": "它對你有什麼特別的意義？",
+            "en": "What makes it special to you?"
+          }
+        ]
+      },
+      "revision_id": 990
+    },
+    {
+      "version_id": "QTS-196-V02",
+      "card_id": "QTS-196",
+      "collection": "self",
+      "before": {
+        "zh": "你的朋友圈裡，有沒有某個人已經像家人一樣重要？",
+        "en": "Is anyone in your circle of friends as important to you as family?"
+      },
+      "after": {
+        "zh": "有哪個朋友，讓你覺得就像家人？",
+        "en": "Which friend feels like family to you?",
+        "followups": []
+      },
+      "revision_id": 991
+    },
+    {
+      "version_id": "QTS-197-V02",
+      "card_id": "QTS-197",
+      "collection": "self",
+      "before": {
+        "zh": "有什麼你想追求的事，曾被失敗或遭拒的害怕擋住？",
+        "en": "What have you wanted to pursue but held back from for fear of failure or rejection?"
+      },
+      "after": {
+        "zh": "你有沒有因為怕失敗，而沒去做想做的事？",
+        "en": "Has fear of failure kept you from doing something you wanted?",
+        "followups": [
+          {
+            "zh": "你當時最怕什麼？",
+            "en": "What were you most afraid of?"
+          }
+        ]
+      },
+      "revision_id": 992
+    },
+    {
+      "version_id": "QTS-198-V02",
+      "card_id": "QTS-198",
+      "collection": "self",
+      "before": {
+        "zh": "家人之間有哪些延續的習慣或儀式，是你最喜歡的？",
+        "en": "Which ongoing family customs or rituals do you most enjoy?"
+      },
+      "after": {
+        "zh": "你最喜歡家裡哪個傳統？",
+        "en": "Which family tradition do you enjoy most?",
+        "followups": []
+      },
+      "revision_id": 993
+    },
+    {
+      "version_id": "QTS-199-V02",
+      "card_id": "QTS-199",
+      "collection": "self",
+      "before": {
+        "zh": "回顧你做過的決定，哪一個最讓你覺得走錯了方向？",
+        "en": "Which decision in your past feels most like a turn in the wrong direction?"
+      },
+      "after": {
+        "zh": "你最後悔做過哪個決定？",
+        "en": "Which decision do you most regret?",
+        "followups": []
+      },
+      "revision_id": 994
+    },
+    {
+      "version_id": "QTS-200-V02",
+      "card_id": "QTS-200",
+      "collection": "self",
+      "before": {
+        "zh": "伴侶的哪些日常小動作，最讓你喜歡或感動？",
+        "en": "Which small everyday gestures from your partner mean the most to you?"
+      },
+      "after": {
+        "zh": "你最喜歡伴侶哪個小動作？",
+        "en": "Which small gesture from your partner do you love most?",
+        "followups": []
+      },
+      "revision_id": 995
+    },
+    {
+      "version_id": "WORK-001-V01",
+      "card_id": "WORK-001",
+      "collection": "work",
+      "before": {
+        "zh": "開始今天的合作前，你希望夥伴先知道你哪個工作習慣？",
+        "en": "What work habit would you like your teammates to know before collaborating today?"
+      },
+      "after": {
+        "zh": "一起工作前，你希望同事先了解你什麼？",
+        "en": "What would you like colleagues to know before working with you?",
+        "followups": []
+      },
+      "revision_id": 1020
+    },
+    {
+      "version_id": "WORK-002-V01",
+      "card_id": "WORK-002",
+      "collection": "work",
+      "before": {
+        "zh": "最近一次合作順利，是大家做對了哪些小事？",
+        "en": "What small things helped a recent collaboration go well?"
+      },
+      "after": {
+        "zh": "上次合作順利，大家做對了什麼？",
+        "en": "What helped your last collaboration go well?",
+        "followups": []
+      },
+      "revision_id": 1021
+    },
+    {
+      "version_id": "WORK-003-V01",
+      "card_id": "WORK-003",
+      "collection": "work",
+      "before": {
+        "zh": "什麼樣的求助訊號，能讓你知道同事需要支援，而不必等到最後？",
+        "en": "What signal would help you notice a teammate needs support before it becomes urgent?"
+      },
+      "after": {
+        "zh": "你需要幫忙時，會怎麼讓同事知道？",
+        "en": "How do you let colleagues know you need help?",
+        "followups": []
+      },
+      "revision_id": 1022
+    },
+    {
+      "version_id": "WORK-004-V01",
+      "card_id": "WORK-004",
+      "collection": "work",
+      "before": {
+        "zh": "當一個決定需要多方參與，誰的觀點還沒有被帶進來？",
+        "en": "Whose perspective is still missing from a decision involving several people?"
+      },
+      "after": {
+        "zh": "這個決定，我們還沒聽到誰的想法？",
+        "en": "Whose views have we not heard about this decision?",
+        "followups": []
+      },
+      "revision_id": 1023
+    },
+    {
+      "version_id": "WORK-005-V01",
+      "card_id": "WORK-005",
+      "collection": "work",
+      "before": {
+        "zh": "在我們的團隊裡，說出「我不知道」通常會得到怎樣的回應？",
+        "en": "How does our team usually respond when someone says they do not know?"
+      },
+      "after": {
+        "zh": "在團隊裡說「我不知道」，會發生什麼？",
+        "en": "What happens when someone says they do not know in this team?",
+        "followups": []
+      },
+      "revision_id": 1024
+    },
+    {
+      "version_id": "WORK-006-V01",
+      "card_id": "WORK-006",
+      "collection": "work",
+      "before": {
+        "zh": "有哪些分工的假設，我們以為彼此知道，卻從未說清楚？",
+        "en": "Which assumptions about responsibilities have we never made explicit?"
+      },
+      "after": {
+        "zh": "目前有哪些分工還沒說清楚？",
+        "en": "Which responsibilities are still unclear?",
+        "followups": []
+      },
+      "revision_id": 1025
+    },
+    {
+      "version_id": "WORK-007-V01",
+      "card_id": "WORK-007",
+      "collection": "work",
+      "before": {
+        "zh": "這次交接，接手的人最需要知道哪一項背景？",
+        "en": "What background information would most help the person receiving this handover?"
+      },
+      "after": {
+        "zh": "這次交接，最不能漏掉什麼資訊？",
+        "en": "What information must not be left out of this handover?",
+        "followups": []
+      },
+      "revision_id": 1026
+    },
+    {
+      "version_id": "WORK-008-V01",
+      "card_id": "WORK-008",
+      "collection": "work",
+      "before": {
+        "zh": "如果夥伴的做法和你不同，你會先想了解什麼，再判斷好不好？",
+        "en": "What would you want to understand before judging a teammate's different approach?"
+      },
+      "after": {
+        "zh": "同事做法不同時，你最想先了解什麼？",
+        "en": "What do you want to understand when a colleague does things differently?",
+        "followups": []
+      },
+      "revision_id": 1027
+    },
+    {
+      "version_id": "WORK-009-V01",
+      "card_id": "WORK-009",
+      "collection": "work",
+      "before": {
+        "zh": "一個反覆發生的問題裡，哪些來自個人習慣，哪些來自流程設計？",
+        "en": "Which parts of a recurring problem come from individual habits, and which from process design?"
+      },
+      "after": {
+        "zh": "這個問題一直出現，哪個做法需要改？",
+        "en": "What way of working needs to change if this problem keeps returning?",
+        "followups": []
+      },
+      "revision_id": 1028
+    },
+    {
+      "version_id": "WORK-010-V01",
+      "card_id": "WORK-010",
+      "collection": "work",
+      "before": {
+        "zh": "目前的工作量與期限，在哪裡出現了不容易說出口的落差？",
+        "en": "Where is there an unspoken gap between workload and available time?"
+      },
+      "after": {
+        "zh": "目前哪件工作，時間最不夠？",
+        "en": "Which task has the least time available right now?",
+        "followups": []
+      },
+      "revision_id": 1029
+    },
+    {
+      "version_id": "WORK-011-V01",
+      "card_id": "WORK-011",
+      "collection": "work",
+      "before": {
+        "zh": "要讓你更安心提出不同意見，團隊可以改變哪個具體做法？",
+        "en": "What specific change would help you feel safer voicing a different opinion?"
+      },
+      "after": {
+        "zh": "團隊怎麼做，你會更敢說出不同意見？",
+        "en": "What could the team do to help you speak up?",
+        "followups": []
+      },
+      "revision_id": 1030
+    },
+    {
+      "version_id": "WORK-012-V01",
+      "card_id": "WORK-012",
+      "collection": "work",
+      "before": {
+        "zh": "如果把「他不配合」換成可觀察的行為，我們實際看見什麼？",
+        "en": "What observable behavior are we referring to when we say someone is uncooperative?"
+      },
+      "after": {
+        "zh": "你說他「不配合」，是指他做了什麼？",
+        "en": "What did they actually do that you call uncooperative?",
+        "followups": []
+      },
+      "revision_id": 1031
+    },
+    {
+      "version_id": "WORK-013-V01",
+      "card_id": "WORK-013",
+      "collection": "work",
+      "before": {
+        "zh": "我們對這個成果的期待，哪些已經一致，哪些仍需要協商？",
+        "en": "Which expectations for this outcome are shared, and which still need negotiation?"
+      },
+      "after": {
+        "zh": "對這次成果，大家還有哪些期待沒談清楚？",
+        "en": "Which expectations for this outcome still need discussing?",
+        "followups": []
+      },
+      "revision_id": 1032
+    },
+    {
+      "version_id": "WORK-014-V01",
+      "card_id": "WORK-014",
+      "collection": "work",
+      "before": {
+        "zh": "這場會議結束時，什麼決定需要有明確的負責人與回看時間？",
+        "en": "Which decision needs a clear owner and review time before this meeting ends?"
+      },
+      "after": {
+        "zh": "這場會議做的決定，接下來由誰負責？",
+        "en": "Who will take responsibility for the decision made in this meeting?",
+        "followups": [
+          {
+            "zh": "我們什麼時候再確認進度？",
+            "en": "When will we check progress?"
+          }
+        ]
+      },
+      "revision_id": 1033
+    },
+    {
+      "version_id": "WORK-015-V01",
+      "card_id": "WORK-015",
+      "collection": "work",
+      "before": {
+        "zh": "你曾收到哪種回饋，讓你比較願意嘗試調整？",
+        "en": "What kind of feedback has made you willing to try an adjustment?"
+      },
+      "after": {
+        "zh": "別人怎麼給建議，你比較聽得進去？",
+        "en": "How do you prefer people to give you feedback?",
+        "followups": []
+      },
+      "revision_id": 1034
+    },
+    {
+      "version_id": "WORK-016-V01",
+      "card_id": "WORK-016",
+      "collection": "work",
+      "before": {
+        "zh": "當同事沒有立刻回覆，你有哪些尚未確認的解釋？",
+        "en": "What unverified explanations do you have when a colleague does not reply promptly?"
+      },
+      "after": {
+        "zh": "同事沒回訊息，除了不在乎還可能是什麼？",
+        "en": "What could explain a colleague not replying, besides not caring?",
+        "followups": []
+      },
+      "revision_id": 1035
+    },
+    {
+      "version_id": "WORK-017-V01",
+      "card_id": "WORK-017",
+      "collection": "work",
+      "before": {
+        "zh": "身為主管，你有哪個善意安排，可能縮小了夥伴的選擇空間？",
+        "en": "As a manager, which well-intended arrangement might limit a teammate's choices?"
+      },
+      "after": {
+        "zh": "你替同事做的哪個決定，可以交還給他？",
+        "en": "Which decision could you give back to your colleague?",
+        "followups": []
+      },
+      "revision_id": 1036
+    },
+    {
+      "version_id": "WORK-018-V01",
+      "card_id": "WORK-018",
+      "collection": "work",
+      "before": {
+        "zh": "團隊現在最缺的是能力、資訊、時間，還是決策權？你怎麼知道？",
+        "en": "Does the team most need skills, information, time, or decision authority, and how do you know?"
+      },
+      "after": {
+        "zh": "團隊現在最需要什麼幫助？",
+        "en": "What help does the team need most right now?",
+        "followups": [
+          {
+            "zh": "你從哪裡看出來的？",
+            "en": "What tells you that?"
+          }
+        ]
+      },
+      "revision_id": 1037
+    },
+    {
+      "version_id": "WORK-019-V01",
+      "card_id": "WORK-019",
+      "collection": "work",
+      "before": {
+        "zh": "回顧一次失誤，我們能學到什麼，而不必先找一個人承擔所有責任？",
+        "en": "What can we learn from a mistake before placing all responsibility on one person?"
+      },
+      "after": {
+        "zh": "從這次失誤，我們能學到什麼？",
+        "en": "What can we learn from this mistake?",
+        "followups": []
+      },
+      "revision_id": 1038
+    },
+    {
+      "version_id": "WORK-020-V01",
+      "card_id": "WORK-020",
+      "collection": "work",
+      "before": {
+        "zh": "哪個我們一直沿用的規則，現在可以用小範圍實驗重新檢視？",
+        "en": "Which longstanding rule could we reexamine through a small experiment?"
+      },
+      "after": {
+        "zh": "團隊哪個舊規則，可以先試著改一改？",
+        "en": "Which old team rule could we try changing?",
+        "followups": []
+      },
+      "revision_id": 1039
+    },
+    {
+      "version_id": "WORK-021-V01",
+      "card_id": "WORK-021",
+      "collection": "work",
+      "before": {
+        "zh": "如果這次只能做好一件事，哪件事最貼近團隊真正的任務？",
+        "en": "If we could do one thing well this time, which would best serve our shared purpose?"
+      },
+      "after": {
+        "zh": "這次最重要的一件事是什麼？",
+        "en": "What is the most important thing to do this time?",
+        "followups": []
+      },
+      "revision_id": 1040
+    },
+    {
+      "version_id": "WORK-022-V01",
+      "card_id": "WORK-022",
+      "collection": "work",
+      "before": {
+        "zh": "你願意讓夥伴如何提醒你，才不會感到被公開羞辱？",
+        "en": "How would you like a teammate to remind you without making you feel publicly shamed?"
+      },
+      "after": {
+        "zh": "你希望同事怎麼提醒你？",
+        "en": "How would you like colleagues to remind you?",
+        "followups": []
+      },
+      "revision_id": 1041
+    },
+    {
+      "version_id": "WORK-023-V01",
+      "card_id": "WORK-023",
+      "collection": "work",
+      "before": {
+        "zh": "為了兼顧成果與人的負荷，我們需要停止、減少或重新協商什麼？",
+        "en": "What should we stop, reduce, or renegotiate to balance results and people's capacity?"
+      },
+      "after": {
+        "zh": "為了讓大家忙得過來，哪件事可以先少做？",
+        "en": "What could we do less of so everyone can manage the workload?",
+        "followups": []
+      },
+      "revision_id": 1042
+    },
+    {
+      "version_id": "WORK-024-V01",
+      "card_id": "WORK-024",
+      "collection": "work",
+      "before": {
+        "zh": "下一次合作，我們各願意做哪一個可被觀察的小調整？",
+        "en": "What observable small adjustment will each of us try in our next collaboration?"
+      },
+      "after": {
+        "zh": "下次合作，你願意先改變哪件小事？",
+        "en": "What small thing are you willing to change next time we work together?",
+        "followups": []
+      },
+      "revision_id": 1043
+    },
+    {
+      "version_id": "EA-SHOW-001-V01",
+      "card_id": "EA-SHOW-001",
+      "collection": "agility",
+      "before": {
+        "zh": "如果暫時不急著把感受變好，你會怎麼描述現在的內在天氣？",
+        "en": "If you did not rush to improve your feelings, how would you describe your inner weather?"
+      },
+      "after": {
+        "zh": "你現在最明顯的感受是什麼？",
+        "en": "What feeling is strongest for you right now?",
+        "followups": []
+      },
+      "revision_id": 729
+    },
+    {
+      "version_id": "EA-SHOW-002-V01",
+      "card_id": "EA-SHOW-002",
+      "collection": "agility",
+      "before": {
+        "zh": "你說自己「很糟」時，能否分辨裡面是失望、委屈、害怕，還是其他感受？",
+        "en": "When you say you feel terrible, can you distinguish disappointment, hurt, fear, or something else?"
+      },
+      "after": {
+        "zh": "你說「很難受」，那是怎樣的感覺？",
+        "en": "When you say you feel bad, what feeling do you mean?",
+        "followups": []
+      },
+      "revision_id": 730
+    },
+    {
+      "version_id": "EA-SHOW-003-V01",
+      "card_id": "EA-SHOW-003",
+      "collection": "agility",
+      "before": {
+        "zh": "這個情緒出現時，身體哪裡最先提醒你？",
+        "en": "Where in your body do you first notice this emotion?"
+      },
+      "after": {
+        "zh": "這個情緒來時，身體哪裡最有感覺？",
+        "en": "Where do you notice this emotion in your body?",
+        "followups": []
+      },
+      "revision_id": 731
+    },
+    {
+      "version_id": "EA-SHOW-004-V01",
+      "card_id": "EA-SHOW-004",
+      "collection": "agility",
+      "before": {
+        "zh": "如果把感受當成一個值得聽見的訊息，它正在提醒你在意什麼？",
+        "en": "If this feeling carried a message worth hearing, what might it reveal you care about?"
+      },
+      "after": {
+        "zh": "這個情緒在提醒你在乎什麼？",
+        "en": "What does this emotion suggest you care about?",
+        "followups": []
+      },
+      "revision_id": 732
+    },
+    {
+      "version_id": "EA-SHOW-005-V01",
+      "card_id": "EA-SHOW-005",
+      "collection": "agility",
+      "before": {
+        "zh": "在承認自己難受的同時，你可以怎麼對自己少一點苛責？",
+        "en": "How could you be less harsh with yourself while acknowledging your distress?"
+      },
+      "after": {
+        "zh": "難受的時候，你可以怎麼對自己好一點？",
+        "en": "How could you be kinder to yourself when you feel bad?",
+        "followups": []
+      },
+      "revision_id": 733
+    },
+    {
+      "version_id": "EA-SHOW-006-V01",
+      "card_id": "EA-SHOW-006",
+      "collection": "agility",
+      "before": {
+        "zh": "你可以容許哪個感受先待在這裡，而不立刻判它對錯？",
+        "en": "Which feeling could you allow to be here before judging it as right or wrong?"
+      },
+      "after": {
+        "zh": "你能先讓這個感受存在一下嗎？",
+        "en": "Could you let this feeling be here for a moment?",
+        "followups": []
+      },
+      "revision_id": 734
+    },
+    {
+      "version_id": "EA-STEP-001-V01",
+      "card_id": "EA-STEP-001",
+      "collection": "agility",
+      "before": {
+        "zh": "把「我就是失敗的人」改成「我注意到自己正在想……」之後，有什麼不同？",
+        "en": "What changes when you say you notice a thought about failure rather than define yourself by it?"
+      },
+      "after": {
+        "zh": "「我失敗了」和「我是失敗的人」，差在哪裡？",
+        "en": "How is failing at something different from being a failure?",
+        "followups": []
+      },
+      "revision_id": 735
+    },
+    {
+      "version_id": "EA-STEP-002-V01",
+      "card_id": "EA-STEP-002",
+      "collection": "agility",
+      "before": {
+        "zh": "現在腦中最響亮的故事，是已確認的事實，還是一種解讀？",
+        "en": "Is the loudest story in your mind a confirmed fact or an interpretation?"
+      },
+      "after": {
+        "zh": "你現在相信的事，有哪些還沒確認？",
+        "en": "What are you believing right now that you have not checked?",
+        "followups": []
+      },
+      "revision_id": 736
+    },
+    {
+      "version_id": "EA-STEP-003-V01",
+      "card_id": "EA-STEP-003",
+      "collection": "agility",
+      "before": {
+        "zh": "如果坐到觀察者的位置，你會怎麼描述自己此刻的反應？",
+        "en": "How would you describe your reaction from an observer's seat?"
+      },
+      "after": {
+        "zh": "回想剛才，你會怎麼描述自己的反應？",
+        "en": "How would you describe the way you just reacted?",
+        "followups": []
+      },
+      "revision_id": 737
+    },
+    {
+      "version_id": "EA-STEP-004-V01",
+      "card_id": "EA-STEP-004",
+      "collection": "agility",
+      "before": {
+        "zh": "情緒想催你立刻做的事，和你可以選擇做的事，有沒有不同？",
+        "en": "Is there a difference between what the emotion urges and what you can choose to do?"
+      },
+      "after": {
+        "zh": "就算有這個情緒，你還可以怎麼做？",
+        "en": "What else could you do, even with this feeling present?",
+        "followups": []
+      },
+      "revision_id": 738
+    },
+    {
+      "version_id": "EA-STEP-005-V01",
+      "card_id": "EA-STEP-005",
+      "collection": "agility",
+      "before": {
+        "zh": "這個反覆出現的想法，有沒有必要每次都由你照單全收？",
+        "en": "Must you accept this recurring thought as true every time it appears?"
+      },
+      "after": {
+        "zh": "這個想法出現時，你一定要相信它嗎？",
+        "en": "Do you have to believe this thought whenever it appears?",
+        "followups": []
+      },
+      "revision_id": 739
+    },
+    {
+      "version_id": "EA-STEP-006-V01",
+      "card_id": "EA-STEP-006",
+      "collection": "agility",
+      "before": {
+        "zh": "在回應之前，你可以怎麼為自己多留下一口呼吸的空間？",
+        "en": "How could you give yourself one more breath of space before responding?"
+      },
+      "after": {
+        "zh": "開口前，你能先停一口氣嗎？",
+        "en": "Could you pause for one breath before speaking?",
+        "followups": []
+      },
+      "revision_id": 740
+    },
+    {
+      "version_id": "EA-WHY-001-V01",
+      "card_id": "EA-WHY-001",
+      "collection": "agility",
+      "before": {
+        "zh": "即使這件事讓你不舒服，你仍希望自己在其中實踐哪種價值？",
+        "en": "Despite the discomfort, what value would you like to practice in this situation?"
+      },
+      "after": {
+        "zh": "心裡不舒服時，你仍覺得什麼事很重要？",
+        "en": "What still matters to you when you feel uncomfortable?",
+        "followups": []
+      },
+      "revision_id": 741
+    },
+    {
+      "version_id": "EA-WHY-002-V01",
+      "card_id": "EA-WHY-002",
+      "collection": "agility",
+      "before": {
+        "zh": "你現在想證明自己是對的，還是想促成某種值得的關係？",
+        "en": "Are you trying to prove yourself right or help create a relationship that matters?"
+      },
+      "after": {
+        "zh": "這場爭執裡，你真正想要的是什麼？",
+        "en": "What do you really want from this disagreement?",
+        "followups": []
+      },
+      "revision_id": 742
+    },
+    {
+      "version_id": "EA-WHY-003-V01",
+      "card_id": "EA-WHY-003",
+      "collection": "agility",
+      "before": {
+        "zh": "哪個選擇比較貼近你想成為的人，而不只是讓此刻快點好過？",
+        "en": "Which choice fits who you want to be rather than merely easing the moment?"
+      },
+      "after": {
+        "zh": "哪個選擇，更像你想成為的人？",
+        "en": "Which choice fits the person you want to be?",
+        "followups": []
+      },
+      "revision_id": 743
+    },
+    {
+      "version_id": "EA-WHY-004-V01",
+      "card_id": "EA-WHY-004",
+      "collection": "agility",
+      "before": {
+        "zh": "你嘴上說重要的事，在最近的時間安排裡有位置嗎？",
+        "en": "Do the things you call important have a place in your recent schedule?"
+      },
+      "after": {
+        "zh": "你重視的事，最近有留時間給它嗎？",
+        "en": "Have you made time lately for what matters to you?",
+        "followups": []
+      },
+      "revision_id": 744
+    },
+    {
+      "version_id": "EA-WHY-005-V01",
+      "card_id": "EA-WHY-005",
+      "collection": "agility",
+      "before": {
+        "zh": "如果不再用別人的稱讚當方向，你會想守住什麼？",
+        "en": "What would guide you if you stopped steering by other people's praise?"
+      },
+      "after": {
+        "zh": "如果沒有人稱讚，你還想做什麼？",
+        "en": "What would you still want to do without anyone praising you?",
+        "followups": []
+      },
+      "revision_id": 745
+    },
+    {
+      "version_id": "EA-WHY-006-V01",
+      "card_id": "EA-WHY-006",
+      "collection": "agility",
+      "before": {
+        "zh": "你願意為哪個重要方向，接受一點可以承擔的不自在？",
+        "en": "For which meaningful direction are you willing to accept some manageable discomfort?"
+      },
+      "after": {
+        "zh": "為了重要的事，你願意試著做什麼？",
+        "en": "What are you willing to try for something that matters?",
+        "followups": [
+          {
+            "zh": "哪個地方讓你不自在？",
+            "en": "What feels uncomfortable about it?"
+          }
+        ]
+      },
+      "revision_id": 746
+    },
+    {
+      "version_id": "EA-MOVE-001-V01",
+      "card_id": "EA-MOVE-001",
+      "collection": "agility",
+      "before": {
+        "zh": "下一個小時裡，有哪個很小的行動能表達你真正重視的事？",
+        "en": "What tiny action in the next hour could express what matters to you?"
+      },
+      "after": {
+        "zh": "接下來一小時，你想先做哪件小事？",
+        "en": "What small thing would you like to do in the next hour?",
+        "followups": []
+      },
+      "revision_id": 723
+    },
+    {
+      "version_id": "EA-MOVE-002-V01",
+      "card_id": "EA-MOVE-002",
+      "collection": "agility",
+      "before": {
+        "zh": "要讓新選擇比較容易發生，你可以先調整哪個環境線索？",
+        "en": "What cue in your environment could make the new choice easier?"
+      },
+      "after": {
+        "zh": "怎麼安排環境，會讓新習慣容易一點？",
+        "en": "How could you arrange your surroundings to make the new habit easier?",
+        "followups": []
+      },
+      "revision_id": 724
+    },
+    {
+      "version_id": "EA-MOVE-003-V01",
+      "card_id": "EA-MOVE-003",
+      "collection": "agility",
+      "before": {
+        "zh": "如果把這次嘗試縮小到不必等狀態完美，第一步會是什麼？",
+        "en": "What first step is small enough to try before you feel perfectly ready?"
+      },
+      "after": {
+        "zh": "不必等準備好，你現在能先做什麼？",
+        "en": "What could you start now without waiting to feel ready?",
+        "followups": []
+      },
+      "revision_id": 725
+    },
+    {
+      "version_id": "EA-MOVE-004-V01",
+      "card_id": "EA-MOVE-004",
+      "collection": "agility",
+      "before": {
+        "zh": "你如何知道自己是在練習新的回應，而不只是壓住原本的感受？",
+        "en": "How would you know you are practicing a new response rather than suppressing a feeling?"
+      },
+      "after": {
+        "zh": "你怎麼知道自己不是在硬忍情緒？",
+        "en": "How would you know you are not just holding your feelings in?",
+        "followups": []
+      },
+      "revision_id": 726
+    },
+    {
+      "version_id": "EA-MOVE-005-V01",
+      "card_id": "EA-MOVE-005",
+      "collection": "agility",
+      "before": {
+        "zh": "當你又回到舊習慣，可以如何重新開始，而不用把整次練習判成失敗？",
+        "en": "How could you restart after an old habit returns without declaring the whole practice a failure?"
+      },
+      "after": {
+        "zh": "又回到老習慣時，你想怎麼重新開始？",
+        "en": "How would you like to restart when an old habit returns?",
+        "followups": []
+      },
+      "revision_id": 727
+    },
+    {
+      "version_id": "EA-MOVE-006-V01",
+      "card_id": "EA-MOVE-006",
+      "collection": "agility",
+      "before": {
+        "zh": "你想在什麼時候回看這次行動，並觀察哪些具體變化？",
+        "en": "When will you review this action, and what concrete changes will you observe?"
+      },
+      "after": {
+        "zh": "你想什麼時候看看這次嘗試的結果？",
+        "en": "When would you like to review how this attempt went?",
+        "followups": [
+          {
+            "zh": "你最想留意什麼？",
+            "en": "What would you most like to notice?"
+          }
+        ]
+      },
+      "revision_id": 728
+    },
+    {
+      "version_id": "PAR-R-001-V01",
+      "card_id": "PAR-R-001",
+      "collection": "parents",
+      "before": {
+        "zh": "孩子做了什麼，是你真的看見或聽見的？你接著做了什麼？",
+        "en": "What did you actually see or hear your child do, and what did you do next?"
+      },
+      "after": {
+        "zh": "剛才孩子實際做了什麼？",
+        "en": "What did your child actually do just now?",
+        "followups": [
+          {
+            "zh": "你接著做了什麼？",
+            "en": "What did you do next?"
+          }
+        ]
+      },
+      "revision_id": 790
+    },
+    {
+      "version_id": "PAR-R-002-V01",
+      "card_id": "PAR-R-002",
+      "collection": "parents",
+      "before": {
+        "zh": "情緒上來時，你身體最先緊繃的是哪個地方？",
+        "en": "Where does your body first tighten when your emotions rise?"
+      },
+      "after": {
+        "zh": "情緒上來時，你身體哪裡會先緊繃？",
+        "en": "Where does your body tighten first when emotions rise?",
+        "followups": []
+      },
+      "revision_id": 791
+    },
+    {
+      "version_id": "PAR-R-003-V01",
+      "card_id": "PAR-R-003",
+      "collection": "parents",
+      "before": {
+        "zh": "在想責備之前，你能先替此刻的感受取一個名字嗎？",
+        "en": "Before you criticize, can you give your present feeling a name?"
+      },
+      "after": {
+        "zh": "責備孩子之前，你現在是什麼心情？",
+        "en": "What are you feeling before you criticize your child?",
+        "followups": []
+      },
+      "revision_id": 792
+    },
+    {
+      "version_id": "PAR-R-004-V01",
+      "card_id": "PAR-R-004",
+      "collection": "parents",
+      "before": {
+        "zh": "如果把剛才的互動畫成慢動作，哪一刻你開始失去選擇的感覺？",
+        "en": "If you replayed the interaction slowly, when did your sense of choice begin to shrink?"
+      },
+      "after": {
+        "zh": "剛才哪一刻，你的情緒變強了？",
+        "en": "At what point did your emotions become stronger?",
+        "followups": []
+      },
+      "revision_id": 793
+    },
+    {
+      "version_id": "PAR-R-005-V01",
+      "card_id": "PAR-R-005",
+      "collection": "parents",
+      "before": {
+        "zh": "現在比較需要先處理眼前的安全與作息，還是適合開始深入談話？",
+        "en": "Does the moment call for immediate safety and routine needs, or is there room for a deeper conversation?"
+      },
+      "after": {
+        "zh": "現在適合聊這件事嗎？",
+        "en": "Is now a good time to talk about this?",
+        "followups": [
+          {
+            "zh": "眼前有什麼需要先處理？",
+            "en": "What needs attention first?"
+          }
+        ]
+      },
+      "revision_id": 794
+    },
+    {
+      "version_id": "PAR-E1-001-V01",
+      "card_id": "PAR-E1-001",
+      "collection": "parents",
+      "before": {
+        "zh": "孩子沒有照做時，你希望被滿足的是尊重、安心、合作，還是別的需要？",
+        "en": "When your child does not comply, are you seeking respect, reassurance, cooperation, or another need?"
+      },
+      "after": {
+        "zh": "孩子不配合時，你最在乎的是什麼？",
+        "en": "What matters most to you when your child does not cooperate?",
+        "followups": []
+      },
+      "revision_id": 760
+    },
+    {
+      "version_id": "PAR-E1-002-V01",
+      "card_id": "PAR-E1-002",
+      "collection": "parents",
+      "before": {
+        "zh": "在你期待孩子改變的背後，有什麼自己的疲憊需要先被看見？",
+        "en": "What exhaustion of your own needs acknowledgment behind your wish for your child to change?"
+      },
+      "after": {
+        "zh": "想叫孩子改之前，你自己是不是已經累了？",
+        "en": "Are you already exhausted before asking your child to change?",
+        "followups": []
+      },
+      "revision_id": 761
+    },
+    {
+      "version_id": "PAR-E1-003-V01",
+      "card_id": "PAR-E1-003",
+      "collection": "parents",
+      "before": {
+        "zh": "你想守護孩子的什麼？這和你要求的那個做法是一回事嗎？",
+        "en": "What are you trying to protect for your child, and is it the same as the method you insist on?"
+      },
+      "after": {
+        "zh": "你要求孩子這樣做，最想保護的是什麼？",
+        "en": "What are you trying to protect by asking your child to do this?",
+        "followups": [
+          {
+            "zh": "還有別的方法嗎？",
+            "en": "Is there another way to protect it?"
+          }
+        ]
+      },
+      "revision_id": 762
+    },
+    {
+      "version_id": "PAR-E1-004-V01",
+      "card_id": "PAR-E1-004",
+      "collection": "parents",
+      "before": {
+        "zh": "你期待孩子理解你什麼，而這個期待是否已經說清楚？",
+        "en": "What do you hope your child understands about you, and have you expressed it clearly?"
+      },
+      "after": {
+        "zh": "你想要孩子知道的事，有說清楚嗎？",
+        "en": "Have you clearly said what you want your child to know?",
+        "followups": []
+      },
+      "revision_id": 763
+    },
+    {
+      "version_id": "PAR-E1-005-V01",
+      "card_id": "PAR-E1-005",
+      "collection": "parents",
+      "before": {
+        "zh": "如果不靠孩子立刻配合，你還可以從哪裡獲得需要的支持？",
+        "en": "Where else could you find support without relying on your child's immediate cooperation?"
+      },
+      "after": {
+        "zh": "如果孩子現在幫不上忙，你還能找誰支持你？",
+        "en": "Who else could support you if your child cannot help right now?",
+        "followups": []
+      },
+      "revision_id": 764
+    },
+    {
+      "version_id": "PAR-C-001-V01",
+      "card_id": "PAR-C-001",
+      "collection": "parents",
+      "before": {
+        "zh": "如果孩子這次沒有照你的安排，你最擔心接下來會發生什麼？",
+        "en": "If your child does not follow your plan this time, what do you fear will happen next?"
+      },
+      "after": {
+        "zh": "孩子沒照你的安排做，你最怕什麼？",
+        "en": "What do you fear if your child does not follow your plan?",
+        "followups": []
+      },
+      "revision_id": 748
+    },
+    {
+      "version_id": "PAR-C-002-V01",
+      "card_id": "PAR-C-002",
+      "collection": "parents",
+      "before": {
+        "zh": "那個讓你害怕的結果，對你作為父母的自我評價意味著什麼？",
+        "en": "What would that feared outcome mean for how you see yourself as a parent?"
+      },
+      "after": {
+        "zh": "孩子沒做到你的期待，你會怎麼看自己？",
+        "en": "How do you see yourself when your child does not meet your expectations?",
+        "followups": []
+      },
+      "revision_id": 749
+    },
+    {
+      "version_id": "PAR-C-003-V01",
+      "card_id": "PAR-C-003",
+      "collection": "parents",
+      "before": {
+        "zh": "此刻的害怕，有多少來自眼前資訊，有多少連到你過去的經驗？",
+        "en": "How much of this fear comes from current information, and how much from earlier experiences?"
+      },
+      "after": {
+        "zh": "這份害怕，和你以前的經驗有關嗎？",
+        "en": "Could this fear be connected to a past experience?",
+        "followups": []
+      },
+      "revision_id": 1045
+    },
+    {
+      "version_id": "PAR-C-004-V01",
+      "card_id": "PAR-C-004",
+      "collection": "parents",
+      "before": {
+        "zh": "當你想把每個細節管好時，你正在努力避免哪種不確定？",
+        "en": "What uncertainty are you trying to avoid when you manage every detail?"
+      },
+      "after": {
+        "zh": "你想把事情管好，是怕出現什麼狀況？",
+        "en": "What are you afraid might happen if you do not stay in control?",
+        "followups": []
+      },
+      "revision_id": 751
+    },
+    {
+      "version_id": "PAR-C-005-V01",
+      "card_id": "PAR-C-005",
+      "collection": "parents",
+      "before": {
+        "zh": "即使暫時找不到深層原因，你能否先承認自己現在需要休息或協助？",
+        "en": "Even without a deeper explanation, can you acknowledge a need for rest or help now?"
+      },
+      "after": {
+        "zh": "先不找原因，你現在最需要什麼？",
+        "en": "Before looking for reasons, what do you need right now?",
+        "followups": []
+      },
+      "revision_id": 752
+    },
+    {
+      "version_id": "PAR-O-001-V01",
+      "card_id": "PAR-O-001",
+      "collection": "parents",
+      "before": {
+        "zh": "你心裡那句「好父母一定要……」，有哪些部分是信念，而不是事實？",
+        "en": "Which parts of your rule that good parents must do something are beliefs rather than facts?"
+      },
+      "after": {
+        "zh": "你對好父母的想法，是從哪裡學來的？",
+        "en": "Where did you learn your ideas about being a good parent?",
+        "followups": []
+      },
+      "revision_id": 1044
+    },
+    {
+      "version_id": "PAR-O-002-V01",
+      "card_id": "PAR-O-002",
+      "collection": "parents",
+      "before": {
+        "zh": "如果孩子的不同意見不是不尊重，還可能代表什麼？",
+        "en": "If your child's disagreement is not disrespect, what else might it mean?"
+      },
+      "after": {
+        "zh": "孩子不同意你，就一定是不尊重嗎？",
+        "en": "Does disagreeing with you always mean your child is disrespectful?",
+        "followups": []
+      },
+      "revision_id": 773
+    },
+    {
+      "version_id": "PAR-O-003-V01",
+      "card_id": "PAR-O-003",
+      "collection": "parents",
+      "before": {
+        "zh": "除了「現在放手，以後就管不動」，還有哪些可能的發展？",
+        "en": "What other outcomes are possible besides believing that allowing choice now means losing all influence later?"
+      },
+      "after": {
+        "zh": "這次讓孩子自己選，就一定會管不動嗎？",
+        "en": "Would letting your child choose this time mean losing all influence?",
+        "followups": []
+      },
+      "revision_id": 774
+    },
+    {
+      "version_id": "PAR-O-004-V01",
+      "card_id": "PAR-O-004",
+      "collection": "parents",
+      "before": {
+        "zh": "你曾在哪個例外中看見，孩子沒有被催促也願意負責？",
+        "en": "When have you seen your child take responsibility without being pushed?"
+      },
+      "after": {
+        "zh": "孩子有沒有哪次，沒人催也自己做了？",
+        "en": "Has your child ever taken responsibility without being pushed?",
+        "followups": []
+      },
+      "revision_id": 775
+    },
+    {
+      "version_id": "PAR-O-005-V01",
+      "card_id": "PAR-O-005",
+      "collection": "parents",
+      "before": {
+        "zh": "這個「只有我盯著才會做好」的想法，有哪些支持證據，又有哪些反例？",
+        "en": "What supports the belief that things work only under your supervision, and what contradicts it?"
+      },
+      "after": {
+        "zh": "「一定要我盯著」這件事，有沒有例外？",
+        "en": "Are there exceptions to the belief that you must always supervise?",
+        "followups": []
+      },
+      "revision_id": 776
+    },
+    {
+      "version_id": "PAR-O-006-V01",
+      "card_id": "PAR-O-006",
+      "collection": "parents",
+      "before": {
+        "zh": "如果孩子目前缺的是能力或支持，而不是意願，你會怎麼重新理解這件事？",
+        "en": "How would your understanding change if your child lacked skills or support rather than willingness?"
+      },
+      "after": {
+        "zh": "孩子會不會是還不會，而不是不肯？",
+        "en": "Could your child be struggling with how to do it, rather than refusing?",
+        "followups": []
+      },
+      "revision_id": 777
+    },
+    {
+      "version_id": "PAR-O-007-V01",
+      "card_id": "PAR-O-007",
+      "collection": "parents",
+      "before": {
+        "zh": "一位知道完整情況、又願意理解你的朋友，可能提供什麼不同視角？",
+        "en": "What other perspective might a compassionate friend with the full picture offer?"
+      },
+      "after": {
+        "zh": "一個了解你的人，會怎麼看你的煩惱？",
+        "en": "How might someone who knows you understand what is troubling you?",
+        "followups": []
+      },
+      "revision_id": 778
+    },
+    {
+      "version_id": "PAR-O-008-V01",
+      "card_id": "PAR-O-008",
+      "collection": "parents",
+      "before": {
+        "zh": "你想保留的價值，有沒有不靠提高音量也能實踐的方式？",
+        "en": "Could you practice the value you want to preserve without raising your voice?"
+      },
+      "after": {
+        "zh": "不用提高音量，你還能怎麼說？",
+        "en": "How else could you say it without raising your voice?",
+        "followups": []
+      },
+      "revision_id": 779
+    },
+    {
+      "version_id": "PAR-O-009-V01",
+      "card_id": "PAR-O-009",
+      "collection": "parents",
+      "before": {
+        "zh": "如果「有界線」和「願意傾聽」可以同時存在，你會看見哪些新選項？",
+        "en": "What new options appear if boundaries and listening can coexist?"
+      },
+      "after": {
+        "zh": "你能一邊守住界線，一邊聽孩子說嗎？",
+        "en": "Could you keep your boundary while listening to your child?",
+        "followups": []
+      },
+      "revision_id": 780
+    },
+    {
+      "version_id": "PAR-O-010-V01",
+      "card_id": "PAR-O-010",
+      "collection": "parents",
+      "before": {
+        "zh": "當你把「他就是故意」暫時改成「我還不知道原因」，接下來想問什麼？",
+        "en": "What would you ask next if you replaced a verdict of deliberate misbehavior with uncertainty about the cause?"
+      },
+      "after": {
+        "zh": "如果先不認定他是故意的，你會想問什麼？",
+        "en": "What would you ask if you did not assume it was deliberate?",
+        "followups": []
+      },
+      "revision_id": 781
+    },
+    {
+      "version_id": "PAR-O-011-V01",
+      "card_id": "PAR-O-011",
+      "collection": "parents",
+      "before": {
+        "zh": "這條教養規則是在保護現在的孩子，還是在延續過去對自己的要求？",
+        "en": "Is this parenting rule protecting your child now or continuing an old demand placed on you?"
+      },
+      "after": {
+        "zh": "這個規矩，是孩子現在需要的嗎？",
+        "en": "Is this rule what your child needs now?",
+        "followups": [
+          {
+            "zh": "你從小也被這樣要求嗎？",
+            "en": "Were you expected to follow this rule growing up?"
+          }
+        ]
+      },
+      "revision_id": 1046
+    },
+    {
+      "version_id": "PAR-O-012-V01",
+      "card_id": "PAR-O-012",
+      "collection": "parents",
+      "before": {
+        "zh": "如果不必在「全管」和「全放」之間選邊，還有哪個中間做法？",
+        "en": "What middle option exists beyond controlling everything or letting everything go?"
+      },
+      "after": {
+        "zh": "除了全部管和完全不管，還有別的做法嗎？",
+        "en": "Is there another way besides controlling everything or nothing?",
+        "followups": []
+      },
+      "revision_id": 783
+    },
+    {
+      "version_id": "PAR-O-013-V01",
+      "card_id": "PAR-O-013",
+      "collection": "parents",
+      "before": {
+        "zh": "有哪些現實限制確實存在，需要協助，而不是只靠改變想法？",
+        "en": "Which real constraints call for support rather than only a change of mindset?"
+      },
+      "after": {
+        "zh": "這件事需要什麼幫忙，不只是換個想法？",
+        "en": "What help does this situation need beyond a change in thinking?",
+        "followups": []
+      },
+      "revision_id": 784
+    },
+    {
+      "version_id": "PAR-O-014-V01",
+      "card_id": "PAR-O-014",
+      "collection": "parents",
+      "before": {
+        "zh": "你願意暫時放下哪個定論，讓孩子有機會告訴你他的版本？",
+        "en": "Which conclusion could you set aside long enough to hear your child's account?"
+      },
+      "after": {
+        "zh": "你願意先放下哪個判斷，聽孩子說說看？",
+        "en": "Which judgment could you set aside to hear your child's side?",
+        "followups": []
+      },
+      "revision_id": 785
+    },
+    {
+      "version_id": "PAR-O-015-V01",
+      "card_id": "PAR-O-015",
+      "collection": "parents",
+      "before": {
+        "zh": "如果新的信念要同時尊重你和孩子，它會比舊信念多容納什麼可能？",
+        "en": "What additional possibilities would a new belief hold if it respected both you and your child?"
+      },
+      "after": {
+        "zh": "怎麼想，能同時顧到你和孩子？",
+        "en": "What way of thinking could make room for both you and your child?",
+        "followups": []
+      },
+      "revision_id": 786
+    },
+    {
+      "version_id": "PAR-O-016-V01",
+      "card_id": "PAR-O-016",
+      "collection": "parents",
+      "before": {
+        "zh": "除了成績和排名，你還能透過哪些具體經驗認識孩子正在發展的能力？",
+        "en": "Beyond grades and rankings, what experiences could help you notice the abilities your child is developing?"
+      },
+      "after": {
+        "zh": "除了成績，你還看見孩子哪些本領？",
+        "en": "What abilities do you notice in your child beyond grades?",
+        "followups": []
+      },
+      "revision_id": 787
+    },
+    {
+      "version_id": "PAR-O-017-V01",
+      "card_id": "PAR-O-017",
+      "collection": "parents",
+      "before": {
+        "zh": "如果換一把衡量的尺，這個你認為「沒有用」的特質，在什麼情境可能有意義？",
+        "en": "With a different measure, in what context might a trait you dismiss as useless become meaningful?"
+      },
+      "after": {
+        "zh": "這個你覺得沒用的特質，在哪裡可能用得上？",
+        "en": "Where might a trait you dismiss as useless become helpful?",
+        "followups": []
+      },
+      "revision_id": 788
+    },
+    {
+      "version_id": "PAR-O-018-V01",
+      "card_id": "PAR-O-018",
+      "collection": "parents",
+      "before": {
+        "zh": "你是否只是從「一定要嚴格」換成「一定要完全信任」？還有哪些不必絕對化的選擇？",
+        "en": "Have you replaced a rule of always being strict with a rule of always trusting completely, and what less absolute choices exist?"
+      },
+      "after": {
+        "zh": "放鬆一點管教，和完全放手一樣嗎？",
+        "en": "Is easing control the same as giving up all guidance?",
+        "followups": []
+      },
+      "revision_id": 789
+    },
+    {
+      "version_id": "PAR-D-001-V01",
+      "card_id": "PAR-D-001",
+      "collection": "parents",
+      "before": {
+        "zh": "你想保留舊信念裡的哪個善意，又想拿掉哪個過度僵硬的條件？",
+        "en": "What caring intention would you keep from the old belief, and what rigid condition would you release?"
+      },
+      "after": {
+        "zh": "你對教養的哪個要求，可以放鬆一點？",
+        "en": "Which parenting demand could you ease a little?",
+        "followups": [
+          {
+            "zh": "有什麼是你仍想保留的？",
+            "en": "What do you still want to keep?"
+          }
+        ]
+      },
+      "revision_id": 753
+    },
+    {
+      "version_id": "PAR-D-002-V01",
+      "card_id": "PAR-D-002",
+      "collection": "parents",
+      "before": {
+        "zh": "請試著寫一句你願意相信、也經得起現實檢驗的新理解。",
+        "en": "What new understanding could you believe in and also test against reality?"
+      },
+      "after": {
+        "zh": "你現在想用哪句話提醒自己？",
+        "en": "What would you like to remind yourself of now?",
+        "followups": [
+          {
+            "zh": "這句話有沒有忽略現實？",
+            "en": "Does that reminder overlook anything real?"
+          }
+        ]
+      },
+      "revision_id": 754
+    },
+    {
+      "version_id": "PAR-D-003-V01",
+      "card_id": "PAR-D-003",
+      "collection": "parents",
+      "before": {
+        "zh": "如果新的回應要兼顧你的負荷與孩子的自主，它會怎麼說？",
+        "en": "What could a new response sound like if it honored both your capacity and your child's autonomy?"
+      },
+      "after": {
+        "zh": "你想怎麼說，才不會委屈自己或逼孩子？",
+        "en": "What could you say without neglecting yourself or pressuring your child?",
+        "followups": []
+      },
+      "revision_id": 755
+    },
+    {
+      "version_id": "PAR-D-004-V01",
+      "card_id": "PAR-D-004",
+      "collection": "parents",
+      "before": {
+        "zh": "你希望這段親子關係長出什麼？哪個做法較能朝那個方向前進？",
+        "en": "What do you want this relationship to grow into, and which response moves toward it?"
+      },
+      "after": {
+        "zh": "你希望和孩子有怎樣的關係？",
+        "en": "What kind of relationship do you want with your child?",
+        "followups": [
+          {
+            "zh": "哪個做法比較接近它？",
+            "en": "Which response would help you move toward it?"
+          }
+        ]
+      },
+      "revision_id": 756
+    },
+    {
+      "version_id": "PAR-D-005-V01",
+      "card_id": "PAR-D-005",
+      "collection": "parents",
+      "before": {
+        "zh": "面對同一件事，你能設計哪兩種不同做法，再比較各自的代價？",
+        "en": "What two responses could you design for the same situation, and what would each cost?"
+      },
+      "after": {
+        "zh": "對孩子生氣時，你還能怎麼回應？",
+        "en": "How else could you respond when you feel angry with your child?",
+        "followups": [
+          {
+            "zh": "你比較想先試哪一種？",
+            "en": "Which would you rather try first?"
+          }
+        ]
+      },
+      "revision_id": 757
+    },
+    {
+      "version_id": "PAR-D-006-V01",
+      "card_id": "PAR-D-006",
+      "collection": "parents",
+      "before": {
+        "zh": "如果有一句要求已經不需要繼續存在，你能否先放下它，而不急著補上一條新規則？",
+        "en": "Could you release a demand that no longer serves you without immediately replacing it with another rule?"
+      },
+      "after": {
+        "zh": "少一個要求，就一定要補一條新規則嗎？",
+        "en": "Must you replace every demand you drop with a new rule?",
+        "followups": []
+      },
+      "revision_id": 758
+    },
+    {
+      "version_id": "PAR-D-007-V01",
+      "card_id": "PAR-D-007",
+      "collection": "parents",
+      "before": {
+        "zh": "如何保留支持孩子的心意，同時承認自己無法決定他人生的全部結果？",
+        "en": "How could you keep your intention to support your child while acknowledging you cannot determine every outcome of their life?"
+      },
+      "after": {
+        "zh": "支持孩子，就一定要替他決定結果嗎？",
+        "en": "Does supporting your child mean deciding how everything turns out?",
+        "followups": []
+      },
+      "revision_id": 759
+    },
+    {
+      "version_id": "PAR-E2-001-V01",
+      "card_id": "PAR-E2-001",
+      "collection": "parents",
+      "before": {
+        "zh": "下次熟悉的情境出現時，你想先練習哪一句新的回應？",
+        "en": "What new sentence would you like to try when the familiar situation returns?"
+      },
+      "after": {
+        "zh": "下次和孩子有衝突，你想先說什麼？",
+        "en": "What would you like to say first in your next conflict with your child?",
+        "followups": []
+      },
+      "revision_id": 765
+    },
+    {
+      "version_id": "PAR-E2-002-V01",
+      "card_id": "PAR-E2-002",
+      "collection": "parents",
+      "before": {
+        "zh": "如果剛才已經對孩子說了重話，你願意如何承認影響並重新連結？",
+        "en": "If you spoke harshly, how could you acknowledge the impact and reconnect?"
+      },
+      "after": {
+        "zh": "如果剛才話說重了，你想怎麼跟孩子道歉？",
+        "en": "How would you like to apologize if you spoke too harshly?",
+        "followups": []
+      },
+      "revision_id": 766
+    },
+    {
+      "version_id": "PAR-E2-003-V01",
+      "card_id": "PAR-E2-003",
+      "collection": "parents",
+      "before": {
+        "zh": "你可以和孩子約定哪個小實驗，讓彼此都知道界線與回看時間？",
+        "en": "What small experiment could you agree on with clear boundaries and a time to review it?"
+      },
+      "after": {
+        "zh": "你想和孩子先試哪個小約定？",
+        "en": "What small agreement would you like to try with your child?",
+        "followups": [
+          {
+            "zh": "你們什麼時候再聊聊結果？",
+            "en": "When will you talk about how it went?"
+          }
+        ]
+      },
+      "revision_id": 767
+    },
+    {
+      "version_id": "PAR-E2-004-V01",
+      "card_id": "PAR-E2-004",
+      "collection": "parents",
+      "before": {
+        "zh": "這次嘗試後，你會觀察什麼，而不只看孩子是否立刻聽話？",
+        "en": "What will you observe after this attempt beyond whether your child immediately obeys?"
+      },
+      "after": {
+        "zh": "除了孩子有沒有聽話，你還想觀察什麼？",
+        "en": "What would you notice besides whether your child obeyed?",
+        "followups": []
+      },
+      "revision_id": 768
+    },
+    {
+      "version_id": "PAR-E2-005-V01",
+      "card_id": "PAR-E2-005",
+      "collection": "parents",
+      "before": {
+        "zh": "若又回到舊反應，你如何照顧自己、承擔影響，再練一次？",
+        "en": "If the old reaction returns, how can you care for yourself, take responsibility, and practice again?"
+      },
+      "after": {
+        "zh": "如果又對孩子發脾氣，你想怎麼補救？",
+        "en": "How would you make things right after losing your temper with your child?",
+        "followups": [
+          {
+            "zh": "有什麼需要先跟孩子說清楚？",
+            "en": "What needs to be cleared up with your child first?"
+          }
+        ]
+      },
+      "revision_id": 769
+    },
+    {
+      "version_id": "PAR-E2-006-V01",
+      "card_id": "PAR-E2-006",
+      "collection": "parents",
+      "before": {
+        "zh": "這個為孩子安排的幫助，是否符合他目前的能力、負荷與需要？你可以如何確認？",
+        "en": "Does the help you have arranged fit your child's current capacity and needs, and how could you check?"
+      },
+      "after": {
+        "zh": "你安排的幫忙，孩子現在用得上嗎？",
+        "en": "Is the help you arranged useful to your child right now?",
+        "followups": [
+          {
+            "zh": "你可以怎麼確認？",
+            "en": "How could you check?"
+          }
+        ]
+      },
+      "revision_id": 770
+    },
+    {
+      "version_id": "PAR-E2-007-V01",
+      "card_id": "PAR-E2-007",
+      "collection": "parents",
+      "before": {
+        "zh": "比起再增加一個要求，你可以先減少哪個不必要的干預，讓孩子練習自主？",
+        "en": "Which unnecessary intervention could you reduce to let your child practice autonomy before adding another demand?"
+      },
+      "after": {
+        "zh": "你可以先少管哪件事，讓孩子自己試？",
+        "en": "What could you step back from so your child can try for themselves?",
+        "followups": []
+      },
+      "revision_id": 771
+    },
+    {
+      "version_id": "STU-001-V01",
+      "card_id": "STU-001",
+      "collection": "students",
+      "before": {
+        "zh": "最近有哪件事，沒有人要求，你也會想自己去查或試試看？",
+        "en": "What have you wanted to look up or try lately without anyone asking you to?"
+      },
+      "after": {
+        "zh": "沒人要求時，你也想去試什麼？",
+        "en": "What would you like to try without anyone asking you to?",
+        "followups": []
+      },
+      "revision_id": 996
+    },
+    {
+      "version_id": "STU-002-V01",
+      "card_id": "STU-002",
+      "collection": "students",
+      "before": {
+        "zh": "做什麼時，你會忘了看時間，而不是一直等結束？",
+        "en": "What makes you lose track of time rather than wait for it to end?"
+      },
+      "after": {
+        "zh": "做什麼事，你會忘記時間？",
+        "en": "What makes you lose track of time?",
+        "followups": []
+      },
+      "revision_id": 997
+    },
+    {
+      "version_id": "STU-003-V01",
+      "card_id": "STU-003",
+      "collection": "students",
+      "before": {
+        "zh": "哪種問題會讓你忍不住想多問一句「為什麼」？",
+        "en": "What kinds of questions make you want to ask one more why?"
+      },
+      "after": {
+        "zh": "什麼事會讓你一直想問「為什麼」？",
+        "en": "What makes you keep asking why?",
+        "followups": []
+      },
+      "revision_id": 998
+    },
+    {
+      "version_id": "STU-004-V01",
+      "card_id": "STU-004",
+      "collection": "students",
+      "before": {
+        "zh": "如果暫時不看成績，你覺得自己在哪些事情上有進步？",
+        "en": "What progress do you notice in yourself when you set grades aside?"
+      },
+      "after": {
+        "zh": "不看成績，你覺得自己哪裡進步了？",
+        "en": "Where have you improved, apart from your grades?",
+        "followups": []
+      },
+      "revision_id": 999
+    },
+    {
+      "version_id": "STU-005-V01",
+      "card_id": "STU-005",
+      "collection": "students",
+      "before": {
+        "zh": "朋友通常會在什麼事情上找你幫忙？你怎麼看待這項能力？",
+        "en": "What do friends usually ask your help with, and how do you see that ability?"
+      },
+      "after": {
+        "zh": "朋友通常找你幫什麼忙？",
+        "en": "What do friends usually ask your help with?",
+        "followups": [
+          {
+            "zh": "這是不是你擅長的事？",
+            "en": "Is that something you are good at?"
+          }
+        ]
+      },
+      "revision_id": 1000
+    },
+    {
+      "version_id": "STU-006-V01",
+      "card_id": "STU-006",
+      "collection": "students",
+      "before": {
+        "zh": "你喜歡自己動手做、整理資訊、和人討論，還是其他學習方式？",
+        "en": "Do you prefer making things, organizing information, talking with others, or another way of learning?"
+      },
+      "after": {
+        "zh": "你用什麼方式學東西最快？",
+        "en": "How do you learn best?",
+        "followups": []
+      },
+      "revision_id": 1001
+    },
+    {
+      "version_id": "STU-007-V01",
+      "card_id": "STU-007",
+      "collection": "students",
+      "before": {
+        "zh": "最近一次有成就感，不論大或小，是因為你做到了什麼？",
+        "en": "What did you do the last time you felt a sense of achievement, however small?"
+      },
+      "after": {
+        "zh": "最近做成哪件事，讓你很有成就感？",
+        "en": "What have you done recently that made you feel proud?",
+        "followups": []
+      },
+      "revision_id": 1002
+    },
+    {
+      "version_id": "STU-008-V01",
+      "card_id": "STU-008",
+      "collection": "students",
+      "before": {
+        "zh": "有沒有一件事，你不一定擅長，卻還是很想繼續練？",
+        "en": "What do you want to keep practicing even though you are not good at it yet?"
+      },
+      "after": {
+        "zh": "哪件事你還不擅長，卻很想繼續練？",
+        "en": "What do you want to keep practicing even if you are not good at it yet?",
+        "followups": []
+      },
+      "revision_id": 1003
+    },
+    {
+      "version_id": "STU-009-V01",
+      "card_id": "STU-009",
+      "collection": "students",
+      "before": {
+        "zh": "如果別人的期待先放一旁，你自己想多了解哪個領域？",
+        "en": "What field would you want to explore if you set other people's expectations aside?"
+      },
+      "after": {
+        "zh": "先不管別人期待，你想多了解什麼？",
+        "en": "What would you like to explore, apart from other people's expectations?",
+        "followups": []
+      },
+      "revision_id": 1004
+    },
+    {
+      "version_id": "STU-010-V01",
+      "card_id": "STU-010",
+      "collection": "students",
+      "before": {
+        "zh": "在團體活動中，你通常喜歡扮演哪一種角色？",
+        "en": "What role do you usually enjoy taking in group activities?"
+      },
+      "after": {
+        "zh": "團體活動時，你最喜歡負責什麼？",
+        "en": "What do you enjoy taking responsibility for in a group?",
+        "followups": []
+      },
+      "revision_id": 1005
+    },
+    {
+      "version_id": "STU-011-V01",
+      "card_id": "STU-011",
+      "collection": "students",
+      "before": {
+        "zh": "什麼樣的日常，會讓你覺得這一天過得值得？",
+        "en": "What kind of day feels worthwhile to you?"
+      },
+      "after": {
+        "zh": "怎樣的一天，會讓你覺得過得很值得？",
+        "en": "What makes a day feel worthwhile to you?",
+        "followups": []
+      },
+      "revision_id": 1006
+    },
+    {
+      "version_id": "STU-012-V01",
+      "card_id": "STU-012",
+      "collection": "students",
+      "before": {
+        "zh": "你欣賞某個人時，真正吸引你的是他的名氣，還是某種做事方式？",
+        "en": "When you admire someone, is it their fame or a way they act that appeals to you?"
+      },
+      "after": {
+        "zh": "你最欣賞某個人的哪個地方？",
+        "en": "What do you most admire about someone you look up to?",
+        "followups": []
+      },
+      "revision_id": 1007
+    },
+    {
+      "version_id": "STU-013-V01",
+      "card_id": "STU-013",
+      "collection": "students",
+      "before": {
+        "zh": "哪一次你以為自己做不到，後來卻發現還能再多試一步？",
+        "en": "When did you find one more step was possible after thinking you could not do something?"
+      },
+      "after": {
+        "zh": "哪次你以為做不到，後來卻做到了？",
+        "en": "When did you manage something you thought you could not do?",
+        "followups": []
+      },
+      "revision_id": 1008
+    },
+    {
+      "version_id": "STU-014-V01",
+      "card_id": "STU-014",
+      "collection": "students",
+      "before": {
+        "zh": "當你和別人比較時，有哪些屬於自己的進度被你忽略了？",
+        "en": "What progress of your own do you overlook when comparing yourself with others?"
+      },
+      "after": {
+        "zh": "和以前的自己比，你哪裡進步了？",
+        "en": "How have you improved compared with your past self?",
+        "followups": []
+      },
+      "revision_id": 1009
+    },
+    {
+      "version_id": "STU-015-V01",
+      "card_id": "STU-015",
+      "collection": "students",
+      "before": {
+        "zh": "現在對未來最想知道的一件事是什麼？你可以向誰了解？",
+        "en": "What do you most want to know about your future options, and who could help you learn?"
+      },
+      "after": {
+        "zh": "對未來，你現在最想知道什麼？",
+        "en": "What would you most like to know about your future?",
+        "followups": [
+          {
+            "zh": "你可以問誰？",
+            "en": "Who could you ask?"
+          }
+        ]
+      },
+      "revision_id": 1010
+    },
+    {
+      "version_id": "STU-016-V01",
+      "card_id": "STU-016",
+      "collection": "students",
+      "before": {
+        "zh": "如果用一個下午體驗感興趣的方向，你想安排什麼小活動？",
+        "en": "What small activity could let you explore an interest for one afternoon?"
+      },
+      "after": {
+        "zh": "如果只有一個下午，你想試哪件有興趣的事？",
+        "en": "What interest would you explore if you had one afternoon?",
+        "followups": []
+      },
+      "revision_id": 1011
+    },
+    {
+      "version_id": "STU-017-V01",
+      "card_id": "STU-017",
+      "collection": "students",
+      "before": {
+        "zh": "在選課或社團之前，你想先確認哪三件事？",
+        "en": "What three things would you want to learn before choosing a class or club?"
+      },
+      "after": {
+        "zh": "選課或社團前，你最想先問清楚什麼？",
+        "en": "What would you most want to ask before choosing a class or club?",
+        "followups": []
+      },
+      "revision_id": 1012
+    },
+    {
+      "version_id": "STU-018-V01",
+      "card_id": "STU-018",
+      "collection": "students",
+      "before": {
+        "zh": "什麼情況下你比較敢說出自己的想法？",
+        "en": "What conditions make it easier for you to share your own ideas?"
+      },
+      "after": {
+        "zh": "什麼時候，你比較敢說出自己的想法？",
+        "en": "When do you feel more comfortable sharing your ideas?",
+        "followups": []
+      },
+      "revision_id": 1013
+    },
+    {
+      "version_id": "STU-019-V01",
+      "card_id": "STU-019",
+      "collection": "students",
+      "before": {
+        "zh": "遇到不懂的事時，哪種求助方式讓你比較自在？",
+        "en": "What way of asking for help feels comfortable when you do not understand something?"
+      },
+      "after": {
+        "zh": "遇到不懂的事，你比較願意怎麼求助？",
+        "en": "How do you prefer to ask for help when you do not understand?",
+        "followups": []
+      },
+      "revision_id": 1014
+    },
+    {
+      "version_id": "STU-020-V01",
+      "card_id": "STU-020",
+      "collection": "students",
+      "before": {
+        "zh": "你想試的方向裡，哪些是好奇，哪些是怕讓別人失望？",
+        "en": "Which possible directions come from curiosity, and which from fear of disappointing others?"
+      },
+      "after": {
+        "zh": "這個方向，是你想試，還是怕別人失望？",
+        "en": "Do you want to try this direction, or are you afraid of disappointing someone?",
+        "followups": []
+      },
+      "revision_id": 1015
+    },
+    {
+      "version_id": "STU-021-V01",
+      "card_id": "STU-021",
+      "collection": "students",
+      "before": {
+        "zh": "如果第一次嘗試沒有喜歡，你可以從中知道自己什麼？",
+        "en": "What could you learn about yourself if you do not enjoy your first attempt?"
+      },
+      "after": {
+        "zh": "試過才發現不喜歡，你學到自己什麼？",
+        "en": "What did trying something you disliked teach you about yourself?",
+        "followups": []
+      },
+      "revision_id": 1016
+    },
+    {
+      "version_id": "STU-022-V01",
+      "card_id": "STU-022",
+      "collection": "students",
+      "before": {
+        "zh": "你可以怎麼向家人說明，自己還在探索，而不是已經決定一輩子？",
+        "en": "How could you explain to your family that you are exploring rather than choosing your whole life?"
+      },
+      "after": {
+        "zh": "你想怎麼讓家人知道，自己還在探索？",
+        "en": "How would you tell your family you are still exploring?",
+        "followups": []
+      },
+      "revision_id": 1017
+    },
+    {
+      "version_id": "STU-023-V01",
+      "card_id": "STU-023",
+      "collection": "students",
+      "before": {
+        "zh": "接下來兩週，你願意為哪個興趣安排一個可以完成的小步驟？",
+        "en": "What manageable step could you take toward an interest in the next two weeks?"
+      },
+      "after": {
+        "zh": "這兩週，你想為自己的興趣先做什麼？",
+        "en": "What would you like to do for an interest over the next two weeks?",
+        "followups": []
+      },
+      "revision_id": 1018
+    },
+    {
+      "version_id": "STU-024-V01",
+      "card_id": "STU-024",
+      "collection": "students",
+      "before": {
+        "zh": "回看這次探索，你想保留、調整或停止的是什麼？",
+        "en": "Looking back on this exploration, what would you keep, change, or stop?"
+      },
+      "after": {
+        "zh": "試過有興趣的事後，你想怎麼繼續？",
+        "en": "After trying something that interests you, how would you like to continue?",
+        "followups": []
+      },
+      "revision_id": 1019
+    }
+  ]
+}
