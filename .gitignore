@@ -11,3 +11,12 @@ __pycache__/
 !.env.example
 .venv/
 venv/
+
+# Private login configuration and any credential documents
+.local/
+username.docx
+**/username.docx
+*.credentials.json
+
+# Generated allowlisted GitHub Pages artifact
+/dist/

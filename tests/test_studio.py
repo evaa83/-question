@@ -4,16 +4,19 @@ from urllib.request import Request, build_opener, HTTPCookieProcessor
 from urllib.error import HTTPError
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import studio
+from local_auth import Auth, make_config
 
 class StudioTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.tmp=tempfile.TemporaryDirectory(); studio.DB_PATH=Path(cls.tmp.name)/'test.sqlite3';studio.initialize();studio.commit_import(studio.preview_import());studio.pilot_seed()
   cls.server=studio.ThreadingHTTPServer(('127.0.0.1',0),studio.Handler);port=cls.server.server_address[1]
-  cls.server.token=secrets.token_urlsafe(32);cls.server.csrf=secrets.token_urlsafe(32);cls.base='http://127.0.0.1:'+str(port)
+  cls.server.auth=Auth(make_config({'username':'test-user','password':'test-password','code':'test-code'}));cls.base='http://127.0.0.1:'+str(port)
   cls.server.allowed_hosts={'127.0.0.1:'+str(port)};cls.server.origins={cls.base}
   cls.thread=threading.Thread(target=cls.server.serve_forever,daemon=True);cls.thread.start()
-  cls.client=build_opener(HTTPCookieProcessor(http.cookiejar.CookieJar()));cls.client.open(cls.base).read()
+  cls.client=build_opener(HTTPCookieProcessor(http.cookiejar.CookieJar()))
+  req=Request(cls.base+'/api/v1/auth/login',data=json.dumps({'username':'test-user','password':'test-password','code':'test-code'}).encode(),headers={'Origin':cls.base,'Content-Type':'application/json'})
+  cls.client.open(req).read();cls.server.csrf=json.load(cls.client.open(cls.base+'/api/v1/auth/status'))['csrf']
  @classmethod
  def tearDownClass(cls): cls.server.shutdown();cls.server.server_close();cls.tmp.cleanup()
  def call(self,path,method='GET',data=None,client=None,csrf=True):

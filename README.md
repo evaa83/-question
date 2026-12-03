@@ -1,30 +1,41 @@
-# 雙語問題卡工作台｜開發交接
+# 問問
 
-解壓後，將整個資料夾放到 Codex、Antigravity 或其他開發 AI 可以讀取的專案目錄。把下面這段話貼給開發 AI。
+雙語提問網站，提供自我探索、工作合作、情緒敏捷力、家長 RECODE、學生探索及 Bars 信念提問。
 
-> 請先讀取 AI_VIBE_CODING.md，再讀取 spec/Question_Card_Studio_Spec_v0.1.md，使用 assets/ 內的實際素材，依交付順序開始開發 M1。請直接修改工作區並跑測試，最後回報可驗證的成果。
+## 網站入口
 
-| 路徑 | 內容 |
-|---|---|
-| [AI_VIBE_CODING.md](AI_VIBE_CODING.md) | 給開發 AI 的指令、工作順序、測試與回報格式 |
-| [spec/Question_Card_Studio_Spec_v0.1.md](spec/Question_Card_Studio_Spec_v0.1.md) | 產品、UX、資料、API、AI 與部署規格 |
-| [assets/source-manifest.json](assets/source-manifest.json) | 八批題庫與照片的對應、匯入順序與預期筆數 |
-| assets/ocr/ | 八批英文原題 Markdown，共 200 筆來源，以及一份封面轉錄 |
-| assets/photos/ | 八張題卡照片及一張封面照，供核對原文 |
+- `index.html`：登入頁，專案根目錄與對外網站的預設入口。
+- `web/app.html`：登入後工作台，只由 Python 伺服器在驗證後提供。
+- `web/login.css`、`web/login.js`：登入畫面樣式與互動。
+- `web/app.js`、`web/style.css`：登入後工作台資源。
 
-規格附錄中的線上連結可用來回查原件。匯入與開發直接使用 ZIP 內的相對路徑。
+## 本機執行
 
-## 已建立本機網站
+首次設定登入資料：`python3 -B local_auth.py`。設定檔存於被 Git 忽略的 `.local/`，不會放入公開網站。
 
-本機使用與驗證方式見 [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md)。
+啟動：`python3 -B studio.py --demo --translate-all --themes --spoken`，或雙擊 `start.command`。
 
-```sh
-python3 -B studio.py --demo --translate-all --themes --spoken
-```
+開啟 http://127.0.0.1:8765/ ，未登入會看到登入頁；登入後才提供題庫、家長專案與活動清單。
 
-瀏覽器開啟 <http://127.0.0.1:8765>。亦可雙擊 `start.command`。
+## 資料夾
 
+| 路徑 | 用途 |
+| --- | --- |
+| `index.html` | 登入入口 |
+| `web/` | 前端資源與受保護工作台 |
+| `studio.py`、`local_auth.py` | Python API、登入與資料管理 |
+| `*_content.py`、`catalog.py` 等 | 題庫與版本更新程式 |
+| `assets/` | 題庫來源、編寫與研究紀錄 |
+| `docs/`、`spec/` | 開發說明與規格，不作網站首頁 |
+| `tests/` | 使用虛構登入資料的測試 |
+| `.local/` | 私密雜湊設定；Git 忽略 |
+| `data/` | 本機資料庫與備份；Git 忽略資料庫 |
+| `dist/` | 僅含登入入口的發布產物；由腳本生成 |
 
-2026-11-26：新增「Bars 信念提問」獨立主題，36 題雙語口語改編、12 個公開來源；詳見 [研究紀錄](docs/bars-inquiry-research.md) 與 assets/research/bars-inquiry.json。使用原啟動指令即會加入新題，不覆蓋使用者修改或封存。題卡詳情、含來源複製與活動匯出均保留參考網址。
+## GitHub Pages
 
-2026-11-30：新增「家長專案」獨立主頁，網址為 `http://127.0.0.1:8765/#parents`。支援一題試用、暫存當次頁面反思、六階段 RECODE 題庫入口，以及家長圈課程規劃區。試用回答不傳送後端；課程報名與公開家長試用部署尚未串接。目前仍為本機服務。
+公開入口：https://evaa83.github.io/-question/ 。執行 `python3 -B scripts/build_pages.py` 會產生只含登入頁、登入樣式及腳本的 `dist/`。發布至 `gh-pages` 分支，Pages 使用該分支根目錄。
+
+Pages 不執行 Python，現階段公開入口可顯示登入頁，但正式登入服務尚未部署。登入頁會先確認服務可用性，沒有後端時停用登入欄位，不會送出帳密。完整登入與題庫請使用本機網址。正式對外登入需要部署 Python 後端至支援它的主機。
+
+說明：[本機登入](docs/local-login.md)、[網站發布](docs/publishing.md)、[原開發交接](docs/development-handoff.md)。

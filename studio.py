@@ -10,6 +10,7 @@ from catalog import entries as translation_entries
 from concept_search import score as concept_score
 from themed_content import COLLECTIONS, RECODE_STAGES, EA_STAGES, RECODE_GUIDES
 from bars_content import BARS_STAGES
+from local_auth import Auth, TTL
 ROOT = Path(__file__).resolve().parent
 DB_PATH = ROOT / 'data/studio.sqlite3'
 DECK = 'AEPENTON《200 Questions to self》'
@@ -256,17 +257,23 @@ class Handler(BaseHTTPRequestHandler):
  def send(self,data,status=200,ctype='application/json; charset=utf-8',extra=None):
   body=(dump(data) if ctype.startswith('application/json') else data).encode() if not isinstance(data,bytes) else data
   self.send_response(status)
-  for k,v in {'Content-Type':ctype,'Content-Length':str(len(body)),'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'same-origin','Content-Security-Policy':"default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'self'",**(extra or {})}.items(): self.send_header(k,v)
+  for k,v in {'Content-Type':ctype,'Content-Length':str(len(body)),'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'same-origin','Content-Security-Policy':"default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",**(extra or {})}.items(): self.send_header(k,v)
   self.end_headers(); self.wfile.write(body)
+ def session_token(self):
+  cookie=SimpleCookie()
+  try:cookie.load(self.headers.get('Cookie',''))
+  except Exception:return ''
+  return cookie['studio_session'].value if 'studio_session' in cookie else ''
+ def current_session(self):return self.server.auth.session(self.session_token())
  def guard(self,write=False):
-  if self.headers.get('Host') not in self.server.allowed_hosts: raise APIError(403,'僅允許本機存取')
-  cookie=SimpleCookie(); cookie.load(self.headers.get('Cookie',''))
-  if 'studio_session' not in cookie or not secrets.compare_digest(cookie['studio_session'].value,self.server.token): raise APIError(401,'請重新開啟本機首頁')
+  if self.headers.get('Host') not in self.server.allowed_hosts:raise APIError(403,'僅允許本機存取')
+  self.login_session=self.current_session()
+  if not self.login_session:raise APIError(401,'請先登入問問')
   if write:
-   origin=self.headers.get('Origin')
-   if origin not in self.server.origins or self.headers.get('X-Studio-CSRF')!=self.server.csrf: raise APIError(403,'請求驗證失敗，請重新載入')
+   if self.headers.get('Origin') not in self.server.origins or self.headers.get('X-Studio-CSRF')!=self.login_session['csrf']:raise APIError(403,'請求驗證失敗，請重新載入')
  def body(self):
   size=int(self.headers.get('Content-Length','0'))
+  if size<0:raise APIError(422,'內容長度不正確')
   if size>200000: raise APIError(413,'內容過大')
   try: return json.loads(self.rfile.read(size))
   except Exception: raise APIError(422,'JSON 格式錯誤')
@@ -278,10 +285,26 @@ class Handler(BaseHTTPRequestHandler):
   try:
    p=urlparse(self.path); path=unquote(p.path); qs=parse_qs(p.query)
    if self.headers.get('Host') not in self.server.allowed_hosts: raise APIError(403,'僅允許本機存取')
-   if method=='GET' and path in ('/','/app.js','/style.css'):
-    name={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[path]
-    ctype={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8'}[path]
-    return self.send((ROOT/'web'/name).read_bytes(),ctype=ctype,extra={'Set-Cookie':'studio_session=%s; HttpOnly; SameSite=Strict; Path=/'%self.server.token} if path=='/' else None)
+   if path=='/api/v1/auth/status' and method=='GET':
+    session=self.current_session()
+    return self.send(dict(authenticated=bool(session),**({'csrf':session['csrf']} if session else {})))
+   if path=='/api/v1/auth/login' and method=='POST':
+    if self.headers.get('Origin') not in self.server.origins or self.headers.get_content_type()!='application/json':raise APIError(403,'請從問問登入頁操作')
+    values=self.body()
+    if not isinstance(values,dict):raise APIError(422,'登入格式不正確')
+    token,status=self.server.auth.login(values)
+    if status==429:return self.send({'message':'嘗試次數過多，請一分鐘後再試。'},429,extra={'Retry-After':'60'})
+    if status!=200:raise APIError(401,'登入資料不正確，請檢查後再試。')
+    self.server.auth.logout(self.session_token())
+    return self.send({'authenticated':True},extra={'Set-Cookie':'studio_session=%s; HttpOnly; SameSite=Strict; Path=/; Max-Age=%d'%(token,TTL)})
+   if path=='/api/v1/auth/logout' and method=='POST':
+    self.guard(True);self.server.auth.logout(self.session_token())
+    return self.send({'authenticated':False},extra={'Set-Cookie':'studio_session=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'})
+   if method=='GET' and path in ('/','/app.js','/style.css','/web/login.js','/web/login.css'):
+    if path=='/app.js':self.guard()
+    file=ROOT/'index.html' if path=='/' and not self.current_session() else ROOT/'web'/({'/':'app.html','/app.js':'app.js','/style.css':'style.css','/web/login.js':'login.js','/web/login.css':'login.css'}[path])
+    ctype='text/html; charset=utf-8' if path=='/' else 'text/javascript; charset=utf-8' if path.endswith('.js') else 'text/css; charset=utf-8'
+    return self.send(file.read_bytes(),ctype=ctype)
    self.guard(method!='GET')
    if path.startswith('/photos/') and method=='GET':
     file=(ROOT/'assets'/path.lstrip('/')).resolve()
@@ -291,7 +314,7 @@ class Handler(BaseHTTPRequestHandler):
     with connect() as c:
      stats={'sources':c.execute('SELECT COUNT(*) FROM sources').fetchone()[0],'cards':c.execute('SELECT COUNT(*) FROM cards').fetchone()[0],'active':c.execute("SELECT COUNT(DISTINCT card_id) FROM versions WHERE state='已啟用'").fetchone()[0],'drafts':c.execute("SELECT COUNT(*) FROM versions WHERE state='草稿'").fetchone()[0],'translated':sum(bool(json.loads(r[0]).get('zh','').strip()) for r in c.execute("SELECT content FROM revisions JOIN versions ON revisions.id=versions.latest_revision WHERE versions.kind='原題翻譯'"))}
      topics=sorted(set(t for r in c.execute('SELECT content FROM revisions JOIN versions ON revisions.id=versions.active_revision') for t in json.loads(r[0])['topics']))
-    return self.send(dict(csrf=self.server.csrf,stats=stats,ages=AGES,contexts=CONTEXTS,purposes=PURPOSES,sharing=SHARING,topics=topics,local=True,ai=False,collections=[dict(x,count=len(search({'collection':x['id']}))) for x in COLLECTIONS],recode_stages=RECODE_STAGES,ea_stages=EA_STAGES,bars_stages=BARS_STAGES,recode_guides=RECODE_GUIDES))
+    return self.send(dict(csrf=self.login_session['csrf'],stats=stats,ages=AGES,contexts=CONTEXTS,purposes=PURPOSES,sharing=SHARING,topics=topics,local=True,ai=False,collections=[dict(x,count=len(search({'collection':x['id']}))) for x in COLLECTIONS],recode_stages=RECODE_STAGES,ea_stages=EA_STAGES,bars_stages=BARS_STAGES,recode_guides=RECODE_GUIDES))
    if path=='/api/v1/cards' and method=='GET':
     f={k:qs.get(k,[]) for k in ['ages','contexts','topics']}; f.update({k:qs.get(k,[''])[0] for k in ['q','purpose','max_disclosure','sharing','age_match','collection','stage']})
     return self.send({'cards':search(f),'search_mode':'concept','query':f.get('q','')})
@@ -442,8 +465,10 @@ def main():
   from bars_content import apply as apply_bars
   with connect() as c:
    c.execute('BEGIN IMMEDIATE'); print('Bars inquiry: '+dump(apply_bars(c,add_revision,revision_record)),flush=True)
+ try:auth=Auth.load()
+ except Exception:raise SystemExit('請先執行 python3 -B local_auth.py 建立本機登入設定。')
  server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler)
- server.token=secrets.token_urlsafe(32); server.csrf=secrets.token_urlsafe(32)
+ server.auth=auth
  server.allowed_hosts={'127.0.0.1:%d'%args.port,'localhost:%d'%args.port}; server.origins={'http://'+x for x in server.allowed_hosts}
  print('Question Card Studio · Local: http://127.0.0.1:%d'%args.port,flush=True)
  print('Imported %d new sources. Pilot annotations: %s'%(result['inserted'],args.demo),flush=True)
