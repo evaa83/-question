@@ -1,0 +1,13 @@
+# Local databases, backups and runtime files
+data/*
+!data/*-preview.jpg
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+.venv/
+venv/
