@@ -147,19 +147,23 @@ def complete_translations():
    c.execute('INSERT INTO audit(action,target) VALUES(?,?)',('complete_translation',v['id'])); changed+=1
  return changed
 
-def revision_record(c,vid,rid=None):
- v=c.execute('SELECT v.*,c.original_en,c.source_card,c.archived FROM versions v JOIN cards c ON c.id=v.card_id WHERE v.id=?',(vid,)).fetchone()
- if not v: return None
- rid=rid or v['active_revision'] or v['latest_revision']
- r=c.execute('SELECT * FROM revisions WHERE id=? AND version_id=?',(rid,vid)).fetchone()
- if not r: return None
+def revision_record(c,vid,rid=None,cache=None):
+ if cache is not None:
+  v=cache['versions'].get(vid)
+  r=cache['revisions'].get((rid or v['active_revision'] or v['latest_revision']) if v else None)
+ else:
+  v=c.execute('SELECT v.*,c.original_en,c.source_card,c.archived FROM versions v JOIN cards c ON c.id=v.card_id WHERE v.id=?',(vid,)).fetchone()
+  rid=rid or v['active_revision'] or v['latest_revision'] if v else None
+  r=c.execute('SELECT * FROM revisions WHERE id=? AND version_id=?',(rid,vid)).fetchone() if v else None
+ if not v or not r or r['version_id']!=vid: return None
+ rid=r['id']
  result=dict(v); result.update(json.loads(r['content'])); result.update(revision_id=rid,revision_no=r['number'],created_at=r['created_at'])
  source_id=v['source_card'] or v['card_id']
- result['sources']=[dict(s) for s in c.execute('SELECT * FROM sources WHERE card_id=? ORDER BY batch,item',(source_id,))]
+ result['sources']=[dict(s) for s in (cache['sources'].get(source_id,[]) if cache is not None else c.execute('SELECT * FROM sources WHERE card_id=? ORDER BY batch,item',(source_id,)))]
  if not result['sources']:
   result['sources']=result.get('_sources',[])
   if not result['sources'] and v['archived']:
-   result['sources']=[dict(s) for s in c.execute('SELECT * FROM sources WHERE raw=? ORDER BY batch,item',(v['original_en'],))]
+   result['sources']=[dict(s) for s in (cache['raw_sources'].get(v['original_en'],[]) if cache is not None else c.execute('SELECT * FROM sources WHERE raw=? ORDER BY batch,item',(v['original_en'],)))]
  if v['kind']=='原題翻譯':
   result['search_concepts']=sorted({tag for x in result['sources'] for tag in translation_entries().get((x['batch'],x['item']),{}).get('topics',[])})
  result.setdefault('collections',['self'] if result['card_id'].startswith(('QTS-','EXT-')) else [])
@@ -184,9 +188,18 @@ def matches(v,f):
   if not any(v['rules'].get(x,{}).get('sharing')==f['sharing'] for x in eligible): return False
  return True
 
-def search(f):
+def library_records():
+ # One request-local snapshot avoids thousands of remote SQL round trips; no stale global cache.
  with connect() as c:
-  values=[revision_record(c,r[0]) for r in c.execute('SELECT id FROM versions ORDER BY card_id,id')]
+  c.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY' if DATABASE_URL else 'BEGIN')
+  cache={'versions':{v['id']:v for v in c.execute('SELECT v.*,c.original_en,c.source_card,c.archived FROM versions v JOIN cards c ON c.id=v.card_id ORDER BY v.card_id,v.id')},'revisions':{},'sources':{},'raw_sources':{}}
+  cache['revisions']={r['id']:r for r in c.execute('SELECT r.* FROM revisions r JOIN versions v ON r.id=COALESCE(v.active_revision,v.latest_revision)')}
+  for s in c.execute('SELECT * FROM sources ORDER BY batch,item'):
+   cache['sources'].setdefault(s['card_id'],[]).append(s);cache['raw_sources'].setdefault(s['raw'],[]).append(s)
+  return [revision_record(c,vid,cache=cache) for vid in cache['versions']]
+
+def search(f,values=None):
+  values=library_records() if values is None else values
   selected={}; query=f.get('q','')
   for v in values:
    if not matches(v,f): continue
@@ -319,7 +332,8 @@ class Handler(BaseHTTPRequestHandler):
     with connect() as c:
      stats={'sources':c.execute('SELECT COUNT(*) FROM sources').fetchone()[0],'cards':c.execute('SELECT COUNT(*) FROM cards').fetchone()[0],'active':c.execute("SELECT COUNT(DISTINCT card_id) FROM versions WHERE state='已啟用'").fetchone()[0],'drafts':c.execute("SELECT COUNT(*) FROM versions WHERE state='草稿'").fetchone()[0],'translated':sum(bool(json.loads(r[0]).get('zh','').strip()) for r in c.execute("SELECT content FROM revisions JOIN versions ON revisions.id=versions.latest_revision WHERE versions.kind='原題翻譯'"))}
      topics=sorted(set(t for r in c.execute('SELECT content FROM revisions JOIN versions ON revisions.id=versions.active_revision') for t in json.loads(r[0])['topics']))
-    return self.send(dict(csrf=self.login_session['csrf'],stats=stats,ages=AGES,contexts=CONTEXTS,purposes=PURPOSES,sharing=SHARING,topics=topics,local=True,ai=False,collections=[dict(x,count=len(search({'collection':x['id']}))) for x in COLLECTIONS],recode_stages=RECODE_STAGES,ea_stages=EA_STAGES,bars_stages=BARS_STAGES,recode_guides=RECODE_GUIDES))
+    values=library_records()
+    return self.send(dict(csrf=self.login_session['csrf'],stats=stats,ages=AGES,contexts=CONTEXTS,purposes=PURPOSES,sharing=SHARING,topics=topics,local=not bool(DATABASE_URL),ai=False,collections=[dict(x,count=len(search({'collection':x['id']},values))) for x in COLLECTIONS],recode_stages=RECODE_STAGES,ea_stages=EA_STAGES,bars_stages=BARS_STAGES,recode_guides=RECODE_GUIDES))
    if path=='/api/v1/cards' and method=='GET':
     f={k:qs.get(k,[]) for k in ['ages','contexts','topics']}; f.update({k:qs.get(k,[''])[0] for k in ['q','purpose','max_disclosure','sharing','age_match','collection','stage']})
     return self.send({'cards':search(f),'search_mode':'concept','query':f.get('q','')})

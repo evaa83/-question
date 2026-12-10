@@ -34,6 +34,13 @@ class ProductionTests(unittest.TestCase):
   self.assertEqual(self.call('/healthz')['status'],200)
   self.assertEqual(self.call(method='OPTIONS')['status'],405)
   self.assertEqual(self.call(method='HEAD')['body'],b'')
+ def test_only_explicit_https_aliases_are_allowed(self):
+  self.app=validator(application_for(Auth(self.config),'https://questions.example',('https://questions-alias.example',)))
+  self.assertEqual(self.call('/api/v1/auth/status',host='questions-alias.example')['status'],200)
+  r=self.call('/api/v1/auth/login','POST',VALUES,host='questions-alias.example',origin='https://questions-alias.example')
+  self.assertEqual(r['status'],200)
+  self.assertEqual(self.call(host='unknown.example')['status'],403)
+  with self.assertRaises(ValueError):application_for(Auth(self.config),'https://questions.example',('http://insecure.example',))
  def test_invalid_runtime_configuration_does_not_start(self):
   for settings in [{},{'STUDIO_DATA_DIR':'relative','STUDIO_AUTH_FILE':'/private/secret.json','PUBLIC_ORIGIN':'https://questions.example'}]:
    with self.assertRaises(ValueError):create_app(settings)

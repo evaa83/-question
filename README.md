@@ -36,10 +36,10 @@
 
 公開入口：https://evaa83.github.io/-question/ 。執行 `python3 -B scripts/build_pages.py` 會產生只含登入頁、登入樣式及腳本的 `dist/`。發布至 `gh-pages` 分支，Pages 使用該分支根目錄。
 
-Pages 不執行 Python，現階段公開入口可顯示登入頁，但正式登入服務尚未部署。登入頁會先確認服務可用性，沒有後端時停用登入欄位，不會送出帳密。完整登入與題庫請使用本機網址。正式對外登入需要部署 Python 後端至支援它的主機。
+Pages 不執行 Python，舊公開入口目前只能顯示登入頁，沒有驗證後端。正式網站已改部署至 Google Cloud：[開啟問問](https://wenwen-455767025864.asia-east1.run.app)。完成使用者登入驗收後，停用 Pages 並將 repository 改為 private。
 
 說明：[本機登入](docs/local-login.md)、[網站發布](docs/publishing.md)、[原開發交接](docs/development-handoff.md)。
 
-## 完整後端部署準備
+## 正式後端部署
 
-新增 `production.py` WSGI 入口、Waitress、PostgreSQL 相容層、共用登入狀態與 Dockerfile。問問獨立 Google Cloud 專案已建立但未連結帳務；依目前決策只做免費準備，尚未部署線上後端。見 [部署計畫](deploy/README.md) 與 [後端部署說明](docs/backend-deployment.md)。
+`production.py`、Waitress 與 PostgreSQL 提供完整後端及共用登入狀態。獨立 Google Cloud 專案 `wenwen-studio-prod` 已開通試營運資源，網站部署於臺灣 Cloud Run，資料保存於 Cloud SQL，私密設定由 Secret Manager 提供。見 [部署計畫](deploy/README.md) 與 [後端部署說明](docs/backend-deployment.md)。

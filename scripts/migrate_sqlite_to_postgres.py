@@ -26,7 +26,10 @@ def migrate(source,database_url):
     rows=snapshot.execute('SELECT * FROM '+table+order).fetchall();counts[table]=len(rows)
     if not rows:continue
     columns=rows[0].keys();sql='INSERT INTO '+table+'('+','.join(columns)+') VALUES('+','.join('?' for _ in columns)+')'
-    for row in rows:c.execute(sql,tuple(row))
+    # Psycopg batches the copy in pipeline mode, avoiding a network round trip per row.
+    from database import sql_for_postgres
+    with c.raw.cursor() as cursor:
+     cursor.executemany(sql_for_postgres(sql,()),[tuple(row) for row in rows])
    for table in ('revisions','activities','activity_items','audit'):
     next_id=c.execute('SELECT COALESCE(MAX(id),0)+1 FROM '+table).fetchone()[0]
     c.execute("SELECT setval(pg_get_serial_sequence(?, 'id'), ?, false)",(table,next_id))

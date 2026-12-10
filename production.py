@@ -30,11 +30,14 @@ class WSGIRequest(studio.Handler):
   else:self.handle_request('GET' if self.command=='HEAD' else self.command)
   return self.status,self.response_headers,self.wfile.getvalue()
 
-def application_for(auth,origin):
- parsed=urlparse(origin)
- if parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.password or parsed.path not in ('','/') or parsed.query or parsed.fragment:raise ValueError('PUBLIC_ORIGIN 必須是 HTTPS 網站網址，不含路徑或帳密。')
- origin=origin.rstrip('/')
- state=SimpleNamespace(auth=auth,allowed_hosts={parsed.netloc},origins={origin})
+def application_for(auth,origin,aliases=()):
+ origins={value.rstrip('/') for value in (origin,*aliases)}
+ hosts=set()
+ for value in origins:
+  parsed=urlparse(value)
+  if parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.password or parsed.path not in ('','/') or parsed.query or parsed.fragment:raise ValueError('PUBLIC_ORIGIN 必須是 HTTPS 網站網址，不含路徑或帳密。')
+  hosts.add(parsed.netloc)
+ state=SimpleNamespace(auth=auth,allowed_hosts=hosts,origins=origins)
  def application(environ,start_response):
   request=WSGIRequest(environ,state);status,headers,body=request.execute()
   start_response('%d %s'%(status,HTTPStatus(status).phrase),headers)
@@ -49,7 +52,8 @@ def create_app(environ=None):
  if not database_url and (not settings.get('STUDIO_DATA_DIR') or not data_dir.is_absolute()):raise ValueError('STUDIO_DATA_DIR 必須指向持久化資料目錄。')
  if not settings.get('STUDIO_AUTH_FILE') or not auth_path.is_absolute():raise ValueError('STUDIO_AUTH_FILE 必須指向主機的私密設定檔。')
  # Load and validate secrets/origin before touching application data. No local fallbacks.
- auth=Auth.load(auth_path);application=application_for(auth,origin)
+ aliases=tuple(x.strip() for x in settings.get('PUBLIC_ORIGIN_ALIASES','').split(',') if x.strip())
+ auth=Auth.load(auth_path);application=application_for(auth,origin,aliases)
  studio.DATABASE_URL=database_url
  if not database_url:
   data_dir.mkdir(parents=True,exist_ok=True);studio.DB_PATH=data_dir/'studio.sqlite3'
@@ -62,7 +66,7 @@ def create_app(environ=None):
   c.execute('BEGIN IMMEDIATE')
   for migrate in (themes,spoken,parents,bars):migrate(c,studio.add_revision,studio.revision_record)
  from persistent_auth import DatabaseAuth
- return application_for(DatabaseAuth(auth.config,studio.connect),origin)
+ return application_for(DatabaseAuth(auth.config,studio.connect),origin,aliases)
 
 if __name__=='__main__':
  try:

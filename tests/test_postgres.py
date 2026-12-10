@@ -52,6 +52,9 @@ class PostgresTests(unittest.TestCase):
    finally:
     studio.DATABASE_URL=previous_url;studio.DB_PATH=previous_path;pg.cleanup()
  def test_full_library_and_revision_snapshot(self):
+  with studio.connect() as c:
+   for record in studio.library_records():
+    self.assertEqual(record,studio.revision_record(c,record['id']))
   self.assertEqual(len(studio.search({'collection':'bars'})),36);self.assertEqual(len(studio.search({'collection':'parents'})),80)
   with studio.connect() as c:
    v=studio.revision_record(c,'BARS-001-V01');aid=c.execute('INSERT INTO activities(title) VALUES(?)',('PG activity',)).lastrowid

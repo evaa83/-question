@@ -1,6 +1,6 @@
 # 完整線上服務部署準備
 
-目前只有程式與免費準備，未部署正式網站。Google Cloud 專案 `wenwen-studio-prod` 已建立，未連結帳務；使用者暫不建立付費資源。上線步驟見 [部署計畫](../deploy/README.md)。
+使用者已於 2026-12-10 同意試營運費用。Google Cloud 專案 `wenwen-studio-prod` 已連結帳務，正在部署正式網站。進度與上線步驟見 [部署計畫](../deploy/README.md)。
 
 ## 執行需求
 
@@ -9,6 +9,7 @@
 ## 私密與服務設定
 
 - `PUBLIC_ORIGIN`：正式 HTTPS 網址，只含協定與網域，不含路徑。
+- `PUBLIC_ORIGIN_ALIASES`：明確列出的其他 HTTPS 網址，以逗號分隔；僅用於 Cloud Run 的兩種正式網域，不接受任意 Host。
 - `DATABASE_URL`：PostgreSQL 連線字串，必須經 Secret Manager 提供，不能放到 repo、公開建置參數或日誌。Cloud Run 偵測到沒有此設定時拒絕退回 SQLite 暫存檔。
 - `STUDIO_AUTH_FILE`：主機私密檔案的絕對路徑，格式採既有 `.local/auth.json` 的雜湊設定；以 Secret Manager 掛載。絕不複製進來源或 Docker image。
 - `PORT`：平台指定 HTTP 埠，預設 8080。
