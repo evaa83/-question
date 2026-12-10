@@ -1,0 +1,16 @@
+{
+  "project_id": "wenwen-studio-prod",
+  "display_name": "Wenwen Production",
+  "preferred_region": "asia-east1",
+  "phase": "free-preparation-only",
+  "billing_link_approved": false,
+  "paid_resources_approved": false,
+  "planned_services": ["Cloud Run", "Cloud SQL PostgreSQL", "Secret Manager", "Artifact Registry", "Cloud Build", "Cloud Logging", "Cloud Monitoring"],
+  "repository_visibility_change": "only-after-successful-live-validation",
+  "runtime": {
+    "start_command": "python -B production.py",
+    "database": "PostgreSQL via private DATABASE_URL",
+    "credentials": "private file mounted through Secret Manager",
+    "sessions": "shared database; opaque cookies; server-side token hashes"
+  }
+}

@@ -39,3 +39,7 @@
 Pages 不執行 Python，現階段公開入口可顯示登入頁，但正式登入服務尚未部署。登入頁會先確認服務可用性，沒有後端時停用登入欄位，不會送出帳密。完整登入與題庫請使用本機網址。正式對外登入需要部署 Python 後端至支援它的主機。
 
 說明：[本機登入](docs/local-login.md)、[網站發布](docs/publishing.md)、[原開發交接](docs/development-handoff.md)。
+
+## 完整後端部署準備
+
+新增 `production.py` WSGI 入口、Waitress、PostgreSQL 相容層、共用登入狀態與 Dockerfile。問問獨立 Google Cloud 專案已建立但未連結帳務；依目前決策只做免費準備，尚未部署線上後端。見 [部署計畫](deploy/README.md) 與 [後端部署說明](docs/backend-deployment.md)。

@@ -13,18 +13,23 @@ from bars_content import BARS_STAGES
 from local_auth import Auth, TTL
 ROOT = Path(__file__).resolve().parent
 DB_PATH = ROOT / 'data/studio.sqlite3'
+DATABASE_URL = None
 DECK = 'AEPENTON《200 Questions to self》'
 LEVELS = {'低':1,'中':2,'高':3}
 
 def norm(s): return ' '.join(unicodedata.normalize('NFKC',s).casefold().split())
 def dump(o): return json.dumps(o, ensure_ascii=False)
 def connect():
+ if DATABASE_URL:
+  from database import Postgres
+  return Postgres(DATABASE_URL)
  c=sqlite3.connect(str(DB_PATH),timeout=15); c.row_factory=sqlite3.Row
  c.execute('PRAGMA foreign_keys=ON'); return c
 
 def initialize():
- DB_PATH.parent.mkdir(exist_ok=True)
+ if not DATABASE_URL:DB_PATH.parent.mkdir(exist_ok=True)
  with connect() as c:
+  if DATABASE_URL:c.execute('BEGIN IMMEDIATE')
   c.executescript('''
   PRAGMA journal_mode=WAL;
   CREATE TABLE IF NOT EXISTS cards(id TEXT PRIMARY KEY, original_en TEXT NOT NULL, source_card TEXT REFERENCES cards(id), archived INTEGER NOT NULL DEFAULT 0);
@@ -266,7 +271,7 @@ class Handler(BaseHTTPRequestHandler):
   return cookie['studio_session'].value if 'studio_session' in cookie else ''
  def current_session(self):return self.server.auth.session(self.session_token())
  def guard(self,write=False):
-  if self.headers.get('Host') not in self.server.allowed_hosts:raise APIError(403,'僅允許本機存取')
+  if self.headers.get('Host') not in self.server.allowed_hosts:raise APIError(403,'網站來源不符合設定')
   self.login_session=self.current_session()
   if not self.login_session:raise APIError(401,'請先登入問問')
   if write:
@@ -284,7 +289,7 @@ class Handler(BaseHTTPRequestHandler):
  def handle_request(self,method):
   try:
    p=urlparse(self.path); path=unquote(p.path); qs=parse_qs(p.query)
-   if self.headers.get('Host') not in self.server.allowed_hosts: raise APIError(403,'僅允許本機存取')
+   if self.headers.get('Host') not in self.server.allowed_hosts: raise APIError(403,'網站來源不符合設定')
    if path=='/api/v1/auth/status' and method=='GET':
     session=self.current_session()
     return self.send(dict(authenticated=bool(session),**({'csrf':session['csrf']} if session else {})))

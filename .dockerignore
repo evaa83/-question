@@ -1,0 +1,11 @@
+.git
+.local
+.env
+.env.*
+**/username.docx
+**/*.credentials.json
+data
+dist
+__pycache__
+**/__pycache__
+*.pyc
